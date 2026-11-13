@@ -1,56 +1,173 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<title>Code128 with Bwip-js</title>
-<style>
-  body { font-family: sans-serif; padding: 20px; }
-  #barcode { margin: 20px 0px; border: solid 1px}
-  textarea { padding: 10px;}
-  
-</style>
-</head>
-<body>
-
-<div id="barcode">
-  <canvas id="canvas"></canvas>
-</div>
-
-<input type="text" id="input" placeholder="Enter text"/>
-<!-- Load Bwip-js -->
-<script src="https://unpkg.com/bwip-js/dist/bwip-js-min.js"></script>
-<script>
-const canvas = document.getElementById("canvas");
-
-function generateBarcode(text) {
-  if (!text) {
-    const ctx = canvas.getContext("2d");
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-    return;
-  }
-
-  try {
-    bwipjs.toCanvas(canvas, {
-      bcid: 'code128',        // Barcode type
-      text: text,             // Data to encode
-      scaleX: 2,              // Horizontal scaling factor
-      scaleY: 2,              // Vertical scaling factor
-      height: 40.8,           // Bar height (in pixels)
-      width: 131.6,           // Overall width (optional)
-      includetext: false,     // Don’t print human-readable text
-      textxalign: 'center',
-      backgroundcolor: 'FFFFFF',
-      barcolor: '000000'
-    });
-  } catch (e) {
-    console.error(e);
-  }
-}
-
-document.getElementById("input").addEventListener("input", e => {
-  generateBarcode(e.target.value);
-});
-</script>
-
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#FBFAF8" />
+    <title>Barcode simulator · Cozey</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./vendor/bwip-js-4.11.4.min.js"></script>
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-inner">
+        <a class="brand" href="./" aria-label="Cozey barcode simulator home"
+          ><img src="./assets/cozey.svg" alt="Cozey"
+        /></a>
+      </div>
+    </header>
+    <main>
+      <div class="intro">
+        <h1>Barcode simulator</h1>
+      </div>
+      <div class="workspace">
+        <section class="editor" aria-labelledby="editor-title">
+          <div class="section-heading">
+            <h2 id="editor-title">What would you like to scan?</h2>
+          </div>
+          <fieldset class="format-field">
+            <legend>Choose a style</legend>
+            <div class="format-options">
+              <label
+                ><input
+                  type="radio"
+                  name="format"
+                  value="code128"
+                  checked
+                /><span
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M3 5v14M6 5v14M10 5v14M12 5v14M16 5v14M19 5v14M21 5v14"
+                    /></svg
+                  >Barcode</span
+                ></label
+              >
+              <label
+                ><input type="radio" name="format" value="qrcode" /><span
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M3 3h6v6H3zM15 3h6v6h-6zM3 15h6v6H3zM15 15h3v3h3v3h-6zM12 3v3M12 10v4h-2M3 12h4M18 12h3M12 18v3"
+                    /></svg
+                  >QR code</span
+                ></label
+              >
+            </div>
+          </fieldset>
+          <label class="field-label" for="value">Text or number</label>
+          <div class="input-wrap">
+            <input
+              id="value"
+              type="text"
+              placeholder="Type or paste here"
+              maxlength="500"
+              autocomplete="off"
+              spellcheck="false"
+              aria-describedby="input-help input-limit error"
+              autofocus
+            /><button
+              id="clear"
+              class="clear"
+              type="button"
+              aria-label="Clear text"
+              hidden
+            >
+              ×
+            </button>
+          </div>
+          <div class="input-meta">
+            <span id="input-help"
+              >Your text will appear exactly as entered.</span
+            >
+          </div>
+          <p id="input-limit" class="input-limit" role="status" hidden>
+            Maximum 500 characters.
+          </p>
+          <p id="error" class="error" role="alert" hidden></p>
+          <div id="auto-notice" class="notice" role="status" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3 2 21h20L12 3Z" />
+              <path d="M12 9v5m0 3v.5" />
+            </svg>
+            <p id="auto-reason"></p>
+          </div>
+          <div class="examples">
+            <button type="button" data-example="ITEM-123456">
+              Try an example
+            </button>
+          </div>
+          <div class="privacy-note">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="5" y="10" width="14" height="11" rx="3" />
+              <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+            </svg>
+            <p>Generated locally. Nothing saved.</p>
+          </div>
+        </section>
+        <section class="preview" aria-labelledby="preview-title">
+          <div class="preview-header">
+            <div class="section-heading">
+              <h2 id="preview-title">Preview</h2>
+            </div>
+          </div>
+          <div id="scan-stage" class="scan-stage">
+            <div id="empty" class="empty">
+              <div class="empty-icon" aria-hidden="true">
+                <svg viewBox="0 0 80 64">
+                  <path d="M2 17V3h14M64 3h14v14M78 47v14H64M16 61H2V47" />
+                  <path
+                    d="M18 18v28M24 18v28M34 18v28M39 18v28M49 18v28M56 18v28M62 18v28"
+                  />
+                </svg>
+              </div>
+              <p>Type something, or try an example.</p>
+            </div>
+            <div id="code-output" class="code-output" hidden>
+              <canvas
+                id="barcode"
+                role="img"
+                aria-label="Generated barcode"
+              ></canvas>
+              <p id="encoded-value" class="encoded-value"></p>
+            </div>
+          </div>
+          <div class="preview-bottom">
+            <div class="actions">
+              <button id="fullscreen" class="button primary" disabled>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M8 3H3v5M16 3h5v5M21 16v5h-5M3 16v5h5" /></svg
+                >Make larger
+              </button>
+              <button id="download" class="button secondary" disabled>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5" /></svg
+                >Save image
+              </button>
+              <button id="print" class="button secondary" disabled>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 8V3h10v5M7 17H3V8h18v9h-4M7 14h10v7H7z" /></svg
+                >Print
+              </button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <dialog id="scan-dialog" aria-labelledby="scan-title">
+      <div class="scan-toolbar">
+        <h2 id="scan-title">Ready for your scanner</h2>
+        <button id="close-scan" class="button secondary">
+          Close <span aria-hidden="true">×</span>
+        </button>
+      </div>
+      <div class="scan-full-content">
+        <img id="scan-image" alt="" />
+        <p id="scan-value"></p>
+      </div>
+      <p class="scan-instruction">
+        Point your scanner at the code. Press Esc to close.
+      </p>
+    </dialog>
+    <div id="toast" class="sr-only" role="status"></div>
+  </body>
 </html>
