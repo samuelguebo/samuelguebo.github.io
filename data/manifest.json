@@ -1,7 +1,0 @@
-{
-  "schemaVersion": 1,
-  "packs": [
-    {"id": "class7-core", "path": "packs/class7-core", "enabled": true},
-    {"id": "class5-preparation", "path": "packs/class5-preparation", "enabled": true}
-  ]
-}

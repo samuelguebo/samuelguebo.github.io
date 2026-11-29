@@ -1,9 +1,11 @@
 import { cp, mkdir, rm, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
+import {readRelease, writeRelease} from './release.mjs';
 
 const root = fileURLToPath(new URL('.', import.meta.url));
 const output = join(root, '_site');
+const release = await readRelease();
 await rm(output, { recursive: true, force: true });
 await mkdir(output, { recursive: true });
 
@@ -12,12 +14,10 @@ for (const path of ['index.html', 'barcode', 'clavier-wiki-kouman']) {
   await cp(join(root, path), join(output, path), { recursive: true });
 }
 
-// This directory exists only in the ignored build output, never in source.
+// Editable En route source lives in the private Unity games repository.
+// Only a generated, checksummed release is retained in this public repository.
 const drivingOutput = join(output, 'drivers-test');
 await mkdir(drivingOutput);
-await cp(join(root, 'drivers-test.html'), join(drivingOutput, 'index.html'));
-for (const path of ['app.js', 'engine.js', 'content.js', 'ui-copy.js', 'audio.js', 'questions.json', 'styles.css', 'assets', 'docs', 'data']) {
-  await cp(join(root, path), join(drivingOutput, path), { recursive: true });
-}
+await writeRelease(drivingOutput, release.files);
 await writeFile(join(output, '.nojekyll'), '');
 console.log('Built existing tools and En route in _site/');

@@ -17,9 +17,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - name: Check application syntax
+      - name: Check generated release integrity
         run: npm run check
-      - name: Test study flows and publication layout
+      - name: Test release paths and preserve existing tools
         run: npm test
       - name: Build static site
         run: npm run build

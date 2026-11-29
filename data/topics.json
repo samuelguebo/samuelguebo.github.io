@@ -1,8 +1,0 @@
-[
-  {"id":"signs","name":{"fr":"Panneaux et signalisation","en":"Signs and signals"},"description":{"fr":"Reconnaître les bons repères.","en":"Recognize the signs that guide you."},"icon":"sign"},
-  {"id":"priorities","name":{"fr":"Intersections et priorités","en":"Intersections and right of way"},"description":{"fr":"Savoir quand laisser passer.","en":"Know when to yield."},"icon":"crossroads"},
-  {"id":"manoeuvres","name":{"fr":"Manœuvres et stationnement","en":"Manoeuvres and parking"},"description":{"fr":"Les bons gestes, au bon moment.","en":"The right move at the right time."},"icon":"car"},
-  {"id":"safety","name":{"fr":"Conduite et sécurité","en":"Driving safely"},"description":{"fr":"Anticiper et garder le contrôle.","en":"Anticipate hazards and stay in control."},"icon":"shield"},
-  {"id":"sharing","name":{"fr":"Partager la route","en":"Sharing the road"},"description":{"fr":"Une place pour chaque usager.","en":"Make room for everyone."},"icon":"people"},
-  {"id":"licence","name":{"fr":"Permis et responsabilités","en":"Licensing and responsibilities"},"description":{"fr":"Comprendre les règles du permis.","en":"Understand your licence and responsibilities."},"icon":"licence"}
-]
