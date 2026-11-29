@@ -16,7 +16,7 @@ for (const path of ['index.html', 'barcode', 'clavier-wiki-kouman']) {
 const drivingOutput = join(output, 'drivers-test');
 await mkdir(drivingOutput);
 await cp(join(root, 'drivers-test.html'), join(drivingOutput, 'index.html'));
-for (const path of ['app.js', 'engine.js', 'questions.json', 'styles.css', 'assets', 'docs']) {
+for (const path of ['app.js', 'engine.js', 'content.js', 'ui-copy.js', 'audio.js', 'questions.json', 'styles.css', 'assets', 'docs', 'data']) {
   await cp(join(root, path), join(drivingOutput, path), { recursive: true });
 }
 await writeFile(join(output, '.nojekyll'), '');

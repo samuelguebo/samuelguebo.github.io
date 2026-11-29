@@ -1,0 +1,1116 @@
+{
+  "locale": "en",
+  "packId": "class7-core",
+  "questions": {
+    "class7-core/q001": {
+      "question": "Unless otherwise posted, what is the speed limit on a provincial highway outside an urban area?",
+      "options": {
+        "a": "100 km/h",
+        "b": "90 km/h",
+        "c": "110 km/h",
+        "d": "80 km/h"
+      },
+      "explanation": "The default limit on a provincial highway outside an urban area is 100 km/h. A local road may have a different limit. Posted signs always take precedence."
+    },
+    "class7-core/q002": {
+      "question": "When backing a passenger vehicle to the left, the driver should:",
+      "options": {
+        "a": "Look in the inside rear-view mirror and make the necessary steering adjustments.",
+        "b": "Look over the right shoulder, occasionally checking the front.",
+        "c": "Look over the left shoulder, occasionally checking the front.",
+        "d": "Use the inside and outside mirrors, without a shoulder check, to see behind and along both sides of the vehicle."
+      },
+      "explanation": "When backing to the left, look over your left shoulder and check the front regularly: it swings in the opposite direction to the rear."
+    },
+    "class7-core/q003": {
+      "question": "At an intersection showing a green right-turn arrow and a red light, a driver:",
+      "options": {
+        "a": "Must stop and wait for a green light before turning in the arrow's direction.",
+        "b": "May drive straight through without stopping.",
+        "c": "May turn safely in the arrow's direction without stopping.",
+        "d": "May turn left without stopping."
+      },
+      "explanation": "The green arrow permits the movement it points to. The red light prohibits the other movements. Check that the way is clear before turning."
+    },
+    "class7-core/q004": {
+      "question": "Under Alberta's demerit point system, a fully licensed driver who is neither a learner nor probationary is suspended upon accumulating:",
+      "options": {
+        "a": "15 points",
+        "b": "8 points",
+        "c": "5 points",
+        "d": "12 points"
+      },
+      "explanation": "A fully licensed driver is suspended upon accumulating 15 points within two years. The threshold for drivers in the graduated licensing program is different: 8 points."
+    },
+    "class7-core/q005": {
+      "question": "When passing a large truck on a two-way highway, a driver should:",
+      "options": {
+        "a": "Leave extra space before returning to the lane ahead of the truck.",
+        "b": "Return to the lane when the truck driver flashes the headlights.",
+        "c": "Return to the lane when the truck is no longer visible in any mirror.",
+        "d": "Return to the lane as soon as the vehicle clears the truck's front bumper."
+      },
+      "explanation": "A truck has large blind spots and needs more distance to stop. Leave a generous gap before moving back in front of it."
+    },
+    "class7-core/q006": {
+      "question": "Which statement best describes the steps for turning right at a red light?",
+      "options": {
+        "a": "Right turns on red are never permitted.",
+        "b": "Signal and check that no sign prohibits the turn, stop, look left and right, yield, then proceed.",
+        "c": "Slow down before turning, look right for cyclists, signal and proceed.",
+        "d": "Signal and slow down before turning, look left, yield to vehicles and proceed."
+      },
+      "explanation": "At a red light, come to a complete stop first. Unless a sign prohibits it, you may then turn right after yielding to pedestrians and traffic with the right of way."
+    },
+    "class7-core/q007": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "Route for vehicles over 4,500 kg",
+        "b": "Route for slow-moving vehicles",
+        "c": "Bus-only lane",
+        "d": "Dangerous goods route"
+      },
+      "explanation": "The black diamond inside a green circle identifies a permitted route for vehicles carrying dangerous goods."
+    },
+    "class7-core/q008": {
+      "question": "A single solid white line between traffic lanes in an urban area means:",
+      "options": {
+        "a": "The line separates vehicles travelling in opposite directions.",
+        "b": "Traffic on the right is faster than traffic on the left.",
+        "c": "Lane changes are not permitted.",
+        "d": "Lane changes are permitted."
+      },
+      "explanation": "White lines separate vehicles travelling in the same direction. You must not change lanes across a solid white line."
+    },
+    "class7-core/q009": {
+      "question": "Before leaving a parking lane to join traffic, you must:",
+      "options": {
+        "a": "Signal, check the mirrors and blind spot, then yield.",
+        "b": "Accelerate without signalling.",
+        "c": "Rely only on the inside rear-view mirror.",
+        "d": "Pull out: moving traffic must let you in."
+      },
+      "explanation": "When leaving a parking lane, signal your intention and check the mirrors as well as the blind spot."
+    },
+    "class7-core/q010": {
+      "question": "What does checking your blind spot mean?",
+      "options": {
+        "a": "Taking a quick look into the blind spot in the direction you intend to move.",
+        "b": "Looking in the left outside mirror.",
+        "c": "Looking in both the inside and outside mirrors.",
+        "d": "Looking in the right outside mirror."
+      },
+      "explanation": "Mirrors do not cover the whole area around the vehicle. A brief look over your shoulder checks the blind spot on the side you intend to move toward."
+    },
+    "class7-core/q011": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "Off-road facilities ahead",
+        "b": "Slippery when wet",
+        "c": "Uneven pavement or a dip in the road",
+        "d": "Detour ahead"
+      },
+      "explanation": "This sign warns of uneven pavement. Slow down and maintain control of the vehicle as you travel through the section."
+    },
+    "class7-core/q012": {
+      "question": "An illuminated red X on an overhead lane-control signal means:",
+      "options": {
+        "a": "Prepare for an emergency vehicle travelling in that lane.",
+        "b": "Reduce your speed below 30 km/h.",
+        "c": "Use the lane only to turn left.",
+        "d": "Traffic is not permitted in that lane."
+      },
+      "explanation": "A red X above a lane means you must not enter or remain in it. Move into a permitted lane as soon as you can do so safely."
+    },
+    "class7-core/q013": {
+      "question": "Can a parent withdraw previously given parental consent for the driver's licence of a person under 18?",
+      "options": {
+        "a": "Yes, if the person is still under 18 and is neither financially independent nor married.",
+        "b": "Yes, if both parents verbally agree to withdraw consent at a registry office.",
+        "c": "No, once given, consent remains in effect until the person turns 18.",
+        "d": "No, but both parents must sign another consent form after a licence suspension."
+      },
+      "explanation": "A parent or guardian can withdraw consent in writing before the driver turns 18. The guide provides exceptions for marriage or financial independence."
+    },
+    "class7-core/q014": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "Do not enter",
+        "b": "Emergency vehicles entering the roadway",
+        "c": "Designated lane closed",
+        "d": "Railway crossing"
+      },
+      "explanation": "The crossbuck marks a railway crossing. Look for trains in both directions and obey lights, gates and signs."
+    },
+    "class7-core/q015": {
+      "question": "When parking downhill on a two-way road, a driver should:",
+      "options": {
+        "a": "Turn the front wheels toward the curb or road edge and apply the parking brake.",
+        "b": "Keep the front wheels straight and apply the parking brake.",
+        "c": "Turn the front wheels away from the curb or road edge and apply the parking brake.",
+        "d": "Apply only the parking brake."
+      },
+      "explanation": "When parking downhill, turn the wheels toward the right edge of the road and apply the parking brake. The curb can help prevent the vehicle from rolling into traffic."
+    },
+    "class7-core/q016": {
+      "question": "If a vehicle behind you is trying to pass on a two-way road, you should:",
+      "options": {
+        "a": "Stay in your lane and move toward its right side.",
+        "b": "Signal right and drive in the parking lane.",
+        "c": "Signal left and remain in the traffic lane.",
+        "d": "Stay in your lane and move toward its left side."
+      },
+      "explanation": "Stay in your lane, near its right side, to help the other driver see and pass. Do not accelerate while being passed."
+    },
+    "class7-core/q017": {
+      "question": "The recommended braking procedure for a normal, smooth stop is to:",
+      "options": {
+        "a": "Continually increase brake pressure until the wheels lock.",
+        "b": "Apply brake pressure, ease off slightly just before stopping, then reapply enough pressure to stop.",
+        "c": "Shift into neutral and hold steady brake pressure until the vehicle stops.",
+        "d": "Gently pump the brake pedal until the vehicle stops."
+      },
+      "explanation": "For a smooth stop, brake early, ease the pressure slightly just before stopping, then reapply it to bring the vehicle to a standstill."
+    },
+    "class7-core/q018": {
+      "question": "Which statement describes the steps for backing in a straight line?",
+      "options": {
+        "a": "Place your left hand at the top of the steering wheel and look over your right shoulder through the rear window.",
+        "b": "Place your right hand at the top of the wheel, look over your left shoulder and use the left outside mirror.",
+        "c": "Place your left hand at the bottom of the wheel and use both outside mirrors.",
+        "d": "Keep both hands on the wheel and rely continuously on the inside mirror for guidance."
+      },
+      "explanation": "To back in a straight line, look through the rear window over your right shoulder. Back very slowly and check the front as well."
+    },
+    "class7-core/q019": {
+      "question": "Which is the best description of a weaving zone?",
+      "options": {
+        "a": "A freeway area where entrance and exit lanes are close together, so vehicles slowing to exit must move among vehicles accelerating to enter.",
+        "b": "A freeway area with a series of curves that require drivers to slow down.",
+        "c": "A freeway area used for emergency parking.",
+        "d": "A restricted-access freeway area where drivers may legally reverse after missing an exit."
+      },
+      "explanation": "In a weaving zone, entering and exiting vehicles must change lanes within a short distance. Adjust your speed and leave space."
+    },
+    "class7-core/q020": {
+      "question": "When are dual turns permitted at an intersection?",
+      "options": {
+        "a": "Only when turning from a one-way road onto another one-way road.",
+        "b": "Whenever the road being entered has at least two lanes.",
+        "c": "Only when indicated by pavement markings or traffic signs.",
+        "d": "Only when the road has six or more lanes."
+      },
+      "explanation": "Dual turns are permitted when signs or pavement arrows indicate them. Each vehicle must stay in its lane throughout the turn."
+    },
+    "class7-core/q021": {
+      "question": "When approaching a yield sign, you must:",
+      "options": {
+        "a": "Yield to vehicles not facing the sign and to all pedestrians in the intersection.",
+        "b": "Always sound the horn to warn other vehicles in the intersection.",
+        "c": "Expect all other vehicles to yield to you.",
+        "d": "Stop and proceed after looking right and left."
+      },
+      "explanation": "Yield to vehicles not facing the sign, as well as to pedestrians. Stop if necessary to let them pass."
+    },
+    "class7-core/q022": {
+      "question": "What does overdriving your headlights mean?",
+      "options": {
+        "a": "The driver cannot see clearly for 1,000 metres.",
+        "b": "The low-beam headlights are incorrectly adjusted.",
+        "c": "The driver is travelling too fast to see an object in time to stop.",
+        "d": "The driver has left the headlights on too long."
+      },
+      "explanation": "Overdriving your headlights means travelling too fast to stop within the illuminated distance. Reduce your speed to allow time to react."
+    },
+    "class7-core/q023": {
+      "question": "Under the graduated licensing program, a driver receives two demerit points for:",
+      "options": {
+        "a": "Having more passengers than seat belts.",
+        "b": "Not wearing a securely fastened seat belt.",
+        "c": "Not buckling a seat belt.",
+        "d": "Not wearing a properly adjusted seat belt."
+      },
+      "explanation": "Having more passengers than seat belts results in two demerit points for a driver in the graduated licensing program."
+    },
+    "class7-core/q024": {
+      "question": "Using the two-second rule to judge a safe following distance:",
+      "options": {
+        "a": "Is more accurate on rural roads than in urban areas.",
+        "b": "Is not accurate above 100 km/h.",
+        "c": "Works at any speed.",
+        "d": "Is not accurate below 100 km/h."
+      },
+      "explanation": "Counting in seconds automatically adjusts the distance to your speed. Two seconds is a minimum in good conditions; increase the gap in rain or on ice."
+    },
+    "class7-core/q025": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "Traffic entering from the right",
+        "b": "Winding road ahead",
+        "c": "Right curve",
+        "d": "Hidden intersection on the right"
+      },
+      "explanation": "The yellow sign warns of a right curve. Adjust your speed before the curve to suit visibility and traction."
+    },
+    "class7-core/q026": {
+      "question": "A driver approaching a flashing red traffic light must:",
+      "options": {
+        "a": "Stop and wait for a flashing green light.",
+        "b": "Slow down and proceed with caution.",
+        "c": "Stop and proceed only when safe.",
+        "d": "Stop until the light turns green."
+      },
+      "explanation": "Treat a flashing red light as a stop sign: stop completely, check the right of way, then proceed when the way is clear."
+    },
+    "class7-core/q027": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "Do not enter",
+        "b": "Slow-moving vehicles ahead",
+        "c": "Warning: yield sign ahead",
+        "d": "Warning: approaching traffic"
+      },
+      "explanation": "This sign warns of a yield sign ahead. Prepare to slow down and let road users with the right of way pass."
+    },
+    "class7-core/q028": {
+      "question": "Under Alberta law, the driver must ensure that all passengers under what age are properly restrained?",
+      "options": {
+        "a": "18 years",
+        "b": "24 years",
+        "c": "21 years",
+        "d": "16 years"
+      },
+      "explanation": "The driver must ensure that passengers under 16 are properly restrained. Use a suitable child restraint when required."
+    },
+    "class7-core/q029": {
+      "question": "When parallel parking, what is the maximum distance between the curb and the wheels nearest it?",
+      "options": {
+        "a": "80 cm",
+        "b": "30 cm",
+        "c": "10 cm",
+        "d": "50 cm"
+      },
+      "explanation": "After parallel parking, the wheels on the curb side must be within 50 cm of the curb."
+    },
+    "class7-core/q030": {
+      "question": "Who is responsible and legally required to report a medical condition, health change or physical disability that could affect a driver's ability to drive?",
+      "options": {
+        "a": "The driver's employer",
+        "b": "The driver",
+        "c": "The driver's physician",
+        "d": "The driver's insurance company"
+      },
+      "explanation": "The driver must report any health condition or medical change that could compromise the ability to drive safely."
+    },
+    "class7-core/q031": {
+      "question": "When a vehicle has stopped to let a pedestrian cross, other vehicles approaching from behind:",
+      "options": {
+        "a": "May pass the stopped vehicle once the pedestrian signal changes to Don't Walk.",
+        "b": "May pass once the pedestrian makes eye contact and stops.",
+        "c": "Must not pass the stopped vehicle; doing so is illegal.",
+        "d": "May pass if no oncoming traffic prevents a safe pass."
+      },
+      "explanation": "Never pass a vehicle stopped for a pedestrian: it may hide someone entering your lane."
+    },
+    "class7-core/q032": {
+      "question": "Unless otherwise directed, which lane should a driver use to turn left from a one-way road?",
+      "options": {
+        "a": "The centre lane",
+        "b": "The lane nearest the right curb",
+        "c": "The left lane nearest the left curb",
+        "d": "The lane to the right of centre"
+      },
+      "explanation": "To turn left from a one-way road, position yourself in the far-left lane unless otherwise directed."
+    },
+    "class7-core/q033": {
+      "question": "When stopped behind another vehicle in traffic, a driver should:",
+      "options": {
+        "a": "Leave about one metre behind the rear bumper of the vehicle ahead.",
+        "b": "Leave enough space to move into another lane without reversing.",
+        "c": "Stay at least 10 metres behind the vehicle ahead.",
+        "d": "Maintain a gap determined by the two-second rule."
+      },
+      "explanation": "When stopped behind a vehicle, leave enough space to drive around it without backing up if necessary."
+    },
+    "class7-core/q034": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "Vehicles may turn left or continue straight",
+        "b": "Left turns prohibited",
+        "c": "Dual left-turn lanes",
+        "d": "Sharp left curve"
+      },
+      "explanation": "Two left-pointing arrows indicate a left turn from two lanes. Stay in your lane during and after the turn."
+    },
+    "class7-core/q035": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "Yield to pedestrians and traffic",
+        "b": "Dangerous goods placard: flammable gas",
+        "c": "Slow-moving vehicle",
+        "d": "Warning: yield sign ahead"
+      },
+      "explanation": "The orange triangle with a red border identifies a slow-moving vehicle. Reduce your speed and plan to pass only if conditions allow."
+    },
+    "class7-core/q036": {
+      "question": "Why is it unsafe to pass a loaded logging truck while it is turning?",
+      "options": {
+        "a": "The load may extend behind the truck and sweep across several lanes during the turn.",
+        "b": "The truck always accelerates in a turn.",
+        "c": "The truck driver must let you pass before turning.",
+        "d": "Trucks cannot turn on a road."
+      },
+      "explanation": "Logs extending behind a truck can sweep across a large part of the roadway during a turn. Stay back and wait."
+    },
+    "class7-core/q037": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "Winding road ahead",
+        "b": "Lane changes permitted",
+        "c": "Slippery when wet",
+        "d": "Weaving zone ahead"
+      },
+      "explanation": "The series of curves warns of a winding road. Slow down before the curves and stay within your lane."
+    },
+    "class7-core/q038": {
+      "question": "A slow-moving vehicle sign must be displayed on the rear of a vehicle that normally travels below:",
+      "options": {
+        "a": "70 km/h",
+        "b": "50 km/h",
+        "c": "40 km/h",
+        "d": "60 km/h"
+      },
+      "explanation": "The slow-moving vehicle triangle applies to vehicles that normally travel below 40 km/h, including some farm machinery."
+    },
+    "class7-core/q039": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "Playground area ahead",
+        "b": "Pedestrian crossing ahead",
+        "c": "School bus stop ahead",
+        "d": "School zone ahead"
+      },
+      "explanation": "The sign warns of a school bus stop. Watch for children and be ready to respond to the bus's lights."
+    },
+    "class7-core/q040": {
+      "question": "When a funeral procession is crossing an intersection, you should:",
+      "options": {
+        "a": "Sound your horn before proceeding.",
+        "b": "Drive through the procession if there is enough space between vehicles.",
+        "c": "Yield and do not cut through the procession.",
+        "d": "Turn on your high beams before proceeding."
+      },
+      "explanation": "Let the procession pass and do not drive between its vehicles. Wait until it has cleared the intersection before proceeding."
+    },
+    "class7-core/q041": {
+      "question": "When driving in an urban area, a driver should scan the road approximately:",
+      "options": {
+        "a": "25 to 30 seconds ahead",
+        "b": "20 to 30 seconds ahead",
+        "c": "12 to 15 seconds ahead",
+        "d": "1 to 6 seconds ahead"
+      },
+      "explanation": "In a city, look at least 12 to 15 seconds ahead. Looking ahead gives you time to spot hazards and respond smoothly."
+    },
+    "class7-core/q042": {
+      "question": "May a driver exceed the speed limit while passing another vehicle?",
+      "options": {
+        "a": "Yes, but only on major highways.",
+        "b": "No, this is never permitted.",
+        "c": "Yes, but by no more than 10 km/h.",
+        "d": "Only when passing more than one vehicle at a time."
+      },
+      "explanation": "The speed limit still applies when passing. If you cannot pass within the limit, wait for a safe opportunity."
+    },
+    "class7-core/q043": {
+      "question": "If the vehicle's right tires leave the paved roadway, the driver should:",
+      "options": {
+        "a": "Brake firmly and countersteer back onto the pavement.",
+        "b": "Hold the steering wheel firmly, ease off the accelerator, then gradually return to the pavement.",
+        "c": "Accelerate slightly, then turn the wheel sharply to return to the pavement.",
+        "d": "Move completely off the pavement, then turn back onto it."
+      },
+      "explanation": "Hold the wheel firmly and slow down by easing off the accelerator. Check traffic, then return gradually to the roadway without sudden movements."
+    },
+    "class7-core/q044": {
+      "question": "Besides driving at night, when must you turn on your headlights?",
+      "options": {
+        "a": "When you cannot see clearly 150 metres ahead.",
+        "b": "Only after 10 p.m.",
+        "c": "Only on an unlit road.",
+        "d": "Only when visibility falls below 10 metres."
+      },
+      "explanation": "Use your headlights at night and whenever you cannot see clearly 150 metres ahead. Daytime running lights do not replace full vehicle lighting."
+    },
+    "class7-core/q045": {
+      "question": "A deceleration lane is:",
+      "options": {
+        "a": "A lane where vehicles reduce speed when leaving a freeway.",
+        "b": "The right lane of a four-lane highway, intended for slower vehicles.",
+        "c": "A lane reserved for slow vehicles on hills.",
+        "d": "The lane immediately to the right of a solid yellow highway line."
+      },
+      "explanation": "A deceleration lane lets you leave the main traffic flow before slowing for an exit. Avoid unnecessary braking in the through lane."
+    },
+    "class7-core/q046": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "School zone",
+        "b": "School pedestrian crossing ahead",
+        "c": "Playground area",
+        "d": "Pedestrian signals ahead"
+      },
+      "explanation": "This sign warns of a school crossing ahead. Slow down and watch for children who may cross."
+    },
+    "class7-core/q047": {
+      "question": "When angle parking, what is the maximum distance between the nearest front wheel and the curb?",
+      "options": {
+        "a": "100 cm",
+        "b": "50 cm",
+        "c": "25 cm",
+        "d": "75 cm"
+      },
+      "explanation": "When angle parking, move forward slowly and position the front wheel nearest the curb within 50 cm of it."
+    },
+    "class7-core/q048": {
+      "question": "According to the basic driver's guide, most skids result from:",
+      "options": {
+        "a": "Driver error",
+        "b": "Bad tires",
+        "c": "Bad brakes",
+        "d": "Icy roads"
+      },
+      "explanation": "Most skids result from a driver's action, such as excessive speed or abrupt braking for the available traction."
+    },
+    "class7-core/q049": {
+      "question": "At a stop sign, a driver must:",
+      "options": {
+        "a": "Stop where visibility is greatest.",
+        "b": "Stop 10 metres before a marked crosswalk or stop line.",
+        "c": "Stop on the marked crosswalk or stop line.",
+        "d": "Stop before entering a crosswalk or crossing a stop line."
+      },
+      "explanation": "Stop before the stop line. If there is no line, stop before the crosswalk; if there is no crosswalk, stop before entering the intersection."
+    },
+    "class7-core/q050": {
+      "question": "What does a flashing yellow traffic light mean?",
+      "options": {
+        "a": "Proceed with caution",
+        "b": "The light is about to turn green",
+        "c": "Stop until the light stops flashing",
+        "d": "The light is turning red"
+      },
+      "explanation": "A flashing yellow light calls for caution. Slow down, check for hazards and cross only when you can do so safely."
+    },
+    "class7-core/q051": {
+      "question": "What distance must you leave when parking near a stop sign?",
+      "options": {
+        "a": "1.5 metres",
+        "b": "5 metres",
+        "c": "10 metres",
+        "d": "3 metres"
+      },
+      "explanation": "Leave at least 5 metres between your parked vehicle and a stop or yield sign."
+    },
+    "class7-core/q052": {
+      "question": "Before leaving a parallel parking space on the right side of a road, you should:",
+      "options": {
+        "a": "Shoulder-check to the right.",
+        "b": "Signal right.",
+        "c": "Shoulder-check to the left.",
+        "d": "Give an outward and upward arm signal."
+      },
+      "explanation": "When leaving the right side of the street, you move left into traffic. Signal and check the left blind spot before moving."
+    },
+    "class7-core/q053": {
+      "question": "When following an emergency vehicle with its lights or siren operating, stay at least:",
+      "options": {
+        "a": "100 metres behind",
+        "b": "75 metres behind",
+        "c": "125 metres behind",
+        "d": "150 metres behind"
+      },
+      "explanation": "Stay at least 150 metres behind an emergency vehicle with its lights or siren operating. Do not use the path it clears to follow closely."
+    },
+    "class7-core/q054": {
+      "question": "A vehicle leaving a parking lot to enter the road:",
+      "options": {
+        "a": "Must stop only if there is a stop sign.",
+        "b": "Does not have to stop.",
+        "c": "Must stop before crossing the sidewalk only if pedestrians are present.",
+        "d": "Must come to a complete stop."
+      },
+      "explanation": "When leaving a driveway, alley or parking lot, stop before crossing the sidewalk, then yield to pedestrians and traffic."
+    },
+    "class7-core/q055": {
+      "question": "In an urban area, a pedestrian at a crosswalk raises an arm approximately at a right angle to the body and points toward the opposite curb. What does this mean?",
+      "options": {
+        "a": "Drivers must stop and yield to the pedestrian.",
+        "b": "The pedestrian is visually impaired and needs help crossing.",
+        "c": "Drivers do not have to yield until the pedestrian leaves the curb.",
+        "d": "Drivers must slow to 30 km/h and be cautious when passing the pedestrian."
+      },
+      "explanation": "The pedestrian is indicating an intention to cross. Slow down and yield without assuming the pedestrian will wait for you."
+    },
+    "class7-core/q056": {
+      "question": "At night, how far behind another vehicle must you switch to low-beam headlights?",
+      "options": {
+        "a": "60 metres",
+        "b": "300 metres",
+        "c": "150 metres",
+        "d": "100 metres"
+      },
+      "explanation": "Use low beams when following within 150 metres of another vehicle so you do not dazzle its driver through the mirrors."
+    },
+    "class7-core/q057": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "Passing lane only",
+        "b": "Passing permitted",
+        "c": "No turns permitted",
+        "d": "Two-way traffic"
+      },
+      "explanation": "The two opposing arrows warn of traffic travelling in both directions. Keep right and check oncoming traffic before manoeuvring."
+    },
+    "class7-core/q058": {
+      "question": "Under the graduated licensing program, a Class 7 learner is suspended upon accumulating:",
+      "options": {
+        "a": "15 demerit points",
+        "b": "12 demerit points",
+        "c": "8 demerit points",
+        "d": "7 demerit points"
+      },
+      "explanation": "The suspension threshold is 8 or more points for drivers in the graduated licensing program, including Class 7 learners."
+    },
+    "class7-core/q059": {
+      "question": "Speed limit signs indicate:",
+      "options": {
+        "a": "The speed you must maintain in all driving conditions.",
+        "b": "The minimum speed permitted on every road.",
+        "c": "The maximum speed permitted in favourable conditions.",
+        "d": "The maximum speed permitted except when passing."
+      },
+      "explanation": "The posted speed is a maximum for ideal conditions. Drive more slowly when road conditions, visibility or traffic require it."
+    },
+    "class7-core/q060": {
+      "question": "What is an uncontrolled intersection?",
+      "options": {
+        "a": "One with a flashing yellow light in one direction and a flashing red light in the other.",
+        "b": "One with traffic signs but no traffic lights.",
+        "c": "One with neither traffic lights nor traffic signs.",
+        "d": "One with yield signs but no stop signs."
+      },
+      "explanation": "An uncontrolled intersection has no signs or signals controlling right of way. Right-of-way rules still apply: be prepared to yield."
+    },
+    "class7-core/q061": {
+      "question": "When approaching a merge sign, a driver should:",
+      "options": {
+        "a": "Stop at the entrance to the other road and wait for a traffic gap.",
+        "b": "Look for a gap, match highway speed in the acceleration lane and merge smoothly.",
+        "c": "Stop and yield to vehicles already on the highway.",
+        "d": "Reduce speed and proceed cautiously."
+      },
+      "explanation": "Use the acceleration lane to adjust your speed, find a gap, signal and merge without forcing other drivers to brake."
+    },
+    "class7-core/q062": {
+      "question": "In reduced visibility caused by fog, smoke or snow, use:",
+      "options": {
+        "a": "Parking lights",
+        "b": "High-beam headlights",
+        "c": "Low-beam headlights",
+        "d": "Daytime running lights"
+      },
+      "explanation": "High beams reflect off fog and smoke. Use low beams and reduce your speed when visibility decreases."
+    },
+    "class7-core/q063": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "Winding road ahead",
+        "b": "T-intersection",
+        "c": "Road narrows on the right",
+        "d": "Merging traffic"
+      },
+      "explanation": "This sign warns that another traffic lane joins yours. Anticipate merging vehicles and maintain a safety gap."
+    },
+    "class7-core/q064": {
+      "question": "When two vehicles approach an uncontrolled T-intersection at right angles at approximately the same time:",
+      "options": {
+        "a": "The vehicle on the left must yield.",
+        "b": "The vehicle on the left has the right of way.",
+        "c": "The vehicle going straight always has the right of way.",
+        "d": "Both vehicles must stop."
+      },
+      "explanation": "At an uncontrolled intersection, if two vehicles arrive at approximately the same time, the one on the left yields to the one on the right. A T-shaped layout does not change this rule."
+    },
+    "class7-core/q065": {
+      "question": "May a driver turn right at a red light?",
+      "options": {
+        "a": "Yes, but only if a sign permits it.",
+        "b": "Yes, after slowing down, if there is no traffic, pedestrian or sign prohibiting the turn.",
+        "c": "Yes, after stopping, if there is no traffic, pedestrian or sign prohibiting the turn.",
+        "d": "No, right turns on red are never permitted."
+      },
+      "explanation": "A right turn on red requires a complete stop first. Check that no sign prohibits it and yield before proceeding."
+    },
+    "class7-core/q066": {
+      "question": "A construction-zone speed limit must be obeyed:",
+      "options": {
+        "a": "Only during daylight hours",
+        "b": "At all times",
+        "c": "Only when a flag person is nearby",
+        "d": "Only when construction workers are present"
+      },
+      "explanation": "Obey a construction speed limit even when workers are absent: hazards such as gravel or changes in the road surface may remain."
+    },
+    "class7-core/q067": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "The lane is reserved for the vehicles shown.",
+        "b": "Traffic is one-way.",
+        "c": "Carpool vehicles only.",
+        "d": "The lane may be used by vehicles carrying dangerous goods."
+      },
+      "explanation": "The symbols identify which vehicles may use the reserved lane. Posted days and times indicate when the restriction applies."
+    },
+    "class7-core/q068": {
+      "question": "When a head restraint is adjusted correctly, its centre is:",
+      "options": {
+        "a": "Level with the top of the ears",
+        "b": "Level with the top of the shoulders",
+        "c": "Level with the neck",
+        "d": "Level with the top of the head"
+      },
+      "explanation": "Adjust the centre of the head restraint to the height of the tops of your ears. Correct adjustment limits head movement in a collision."
+    },
+    "class7-core/q069": {
+      "question": "An acceleration lane is:",
+      "options": {
+        "a": "The left lane of a four-lane highway, used to pass slow vehicles.",
+        "b": "A lane on hills intended for faster vehicles.",
+        "c": "A lane in a merging area for vehicles entering the highway.",
+        "d": "A lane marked by a broken line."
+      },
+      "explanation": "An acceleration lane helps entering vehicles reach a speed compatible with traffic before merging."
+    },
+    "class7-core/q070": {
+      "question": "In an urban area, U-turns are not permitted at:",
+      "options": {
+        "a": "An intersection with marked traffic lanes.",
+        "b": "Roads with a landscaped median.",
+        "c": "An intersection controlled by traffic signals.",
+        "d": "An intersection controlled by stop signs."
+      },
+      "explanation": "In an urban area, a U-turn is prohibited at an intersection controlled by traffic lights unless a sign expressly permits it."
+    },
+    "class7-core/q071": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "Road narrows on the left",
+        "b": "Two-way traffic",
+        "c": "Two-lane highway ends",
+        "d": "Obstruction: keep left"
+      },
+      "explanation": "The sign indicates that the road narrows on the left. Reduce your speed and adjust your position without entering oncoming traffic."
+    },
+    "class7-core/q072": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "Rumble strips",
+        "b": "Construction zone",
+        "c": "Bump in the road",
+        "d": "Pavement ends"
+      },
+      "explanation": "The sign warns of a bump. Slow down before reaching it to maintain control and avoid a hard impact."
+    },
+    "class7-core/q073": {
+      "question": "Without a reduction for recognized driver training, how long is the normal Class 5 probationary period?",
+      "options": {
+        "a": "6 months",
+        "b": "18 months",
+        "c": "2 years",
+        "d": "1 year"
+      },
+      "explanation": "The probationary period is normally 24 months. Recognized training can reduce it by up to 6 months if the other criteria are met."
+    },
+    "class7-core/q074": {
+      "question": "In 2026, at what combined property-damage amount must a collision be reported to police, even if no one is injured?",
+      "options": {
+        "a": "$750",
+        "b": "$5,000",
+        "c": "$1,000",
+        "d": "$2,000"
+      },
+      "explanation": "For 2026, the combined property-damage threshold requiring a report is $5,000. Injuries and other circumstances can require reporting even below that threshold."
+    },
+    "class7-core/q075": {
+      "question": "If another vehicle is following too closely, what should a driver do?",
+      "options": {
+        "a": "Slow down gradually and encourage the other vehicle to pass.",
+        "b": "Press the brake pedal hard.",
+        "c": "Increase speed to as much as 10 km/h above the posted limit.",
+        "d": "Turn on the hazard lights."
+      },
+      "explanation": "Make passing easier by staying predictable and gradually reducing speed if safe. Never brake abruptly to punish the driver behind you."
+    },
+    "class7-core/q076": {
+      "question": "A driver turning left at a steady green light:",
+      "options": {
+        "a": "Has the right of way over oncoming traffic.",
+        "b": "Must stop before the crosswalk line, then continue.",
+        "c": "Has the right of way over pedestrians.",
+        "d": "Must not cross an approaching vehicle's path unless it is safe."
+      },
+      "explanation": "A steady green light does not give you priority to cross the path of oncoming vehicles. Wait for a safe gap and yield to pedestrians as well."
+    },
+    "class7-core/q077": {
+      "question": "A driver examiner will refuse a road test if:",
+      "options": {
+        "a": "The vehicle has more than seven seats.",
+        "b": "The vehicle is registered as a farm vehicle.",
+        "c": "The vehicle is a rental.",
+        "d": "The vehicle is mechanically unsafe."
+      },
+      "explanation": "The test vehicle must be safe to operate. A significant defect can cause the examiner to refuse the test."
+    },
+    "class7-core/q078": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "School area: watch for children",
+        "b": "Truck-only road",
+        "c": "No traffic permitted",
+        "d": "Gas station"
+      },
+      "explanation": "The pentagon showing children identifies a school area. Be ready to slow down and yield; obey any associated speed limit."
+    },
+    "class7-core/q079": {
+      "question": "When passing a large truck on a two-way road, a driver should:",
+      "options": {
+        "a": "Return to the lane when the truck is no longer visible in any mirror.",
+        "b": "Return to the lane as soon as the vehicle clears the truck's front bumper.",
+        "c": "Return to the lane when the truck driver flashes the headlights.",
+        "d": "Leave extra space before returning to the lane."
+      },
+      "explanation": "Before returning to your lane after passing a truck, leave enough space. The truck driver needs visibility and a long braking distance."
+    },
+    "class7-core/q080": {
+      "question": "In a vehicle without anti-lock brakes, threshold braking means:",
+      "options": {
+        "a": "Applying steady braking force just short of wheel lock-up, easing off slightly if the wheels lock.",
+        "b": "Pumping the brake pedal repeatedly until the vehicle stops.",
+        "c": "Releasing brake pressure, then reapplying it until the wheels lock.",
+        "d": "Applying enough brake pressure to lock the wheels and keep them locked."
+      },
+      "explanation": "Without ABS, threshold braking means braking just short of wheel lock-up. If the wheels lock, ease off slightly to regain steering control."
+    },
+    "class7-core/q081": {
+      "question": "On a two-way road, when an emergency vehicle with its siren sounding approaches from any direction, a driver must:",
+      "options": {
+        "a": "Continue at reduced speed, leaving enough room for the emergency vehicle.",
+        "b": "Turn on the four-way hazard lights.",
+        "c": "Stop only if the emergency vehicle has difficulty passing.",
+        "d": "Safely move toward the right edge of the road and stop."
+      },
+      "explanation": "On a two-way road, signal, safely move toward the right edge and stop clear of the intersection until the emergency vehicle has passed."
+    },
+    "class7-core/q082": {
+      "question": "In Alberta, the law requires seat belts to be worn:",
+      "options": {
+        "a": "Only when carrying passengers",
+        "b": "Properly at all times",
+        "c": "Only at high speeds",
+        "d": "Only when driving in a city"
+      },
+      "explanation": "Wear the seat belt correctly, even on a short trip and even if the vehicle has airbags."
+    },
+    "class7-core/q083": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "Heavy trucks only",
+        "b": "No passing",
+        "c": "No vehicles permitted",
+        "d": "Do not enter"
+      },
+      "explanation": "The red circle and slash over two cars means passing is prohibited. Stay behind the vehicle ahead."
+    },
+    "class7-core/q084": {
+      "question": "A driver entering a roundabout:",
+      "options": {
+        "a": "Must yield to traffic on the right.",
+        "b": "Must yield to vehicles already in the roundabout.",
+        "c": "Has the right of way.",
+        "d": "Must yield as a courtesy to whichever vehicle arrived first."
+      },
+      "explanation": "Vehicles entering a roundabout yield to those already circulating. Choose your lane before entering."
+    },
+    "class7-core/q085": {
+      "question": "When turning left from a two-way road onto a one-way road, which lane should the vehicle enter?",
+      "options": {
+        "a": "The lane immediately to the right of centre",
+        "b": "The lane nearest the left curb of the one-way road",
+        "c": "The centre lane of the one-way road",
+        "d": "The right lane of the one-way road"
+      },
+      "explanation": "When turning left onto a one-way road, enter its far-left lane unless markings or signs direct otherwise."
+    },
+    "class7-core/q086": {
+      "question": "When parked uphill on the right side of a road with a curb, which way should you turn the front wheels?",
+      "options": {
+        "a": "Parallel to the curb",
+        "b": "To the left",
+        "c": "Straight ahead",
+        "d": "To the right"
+      },
+      "explanation": "When parked uphill on the right side with a curb, turn the wheels left. Apply the parking brake and secure the transmission appropriately."
+    },
+    "class7-core/q087": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "Pavement ends",
+        "b": "Construction zone",
+        "c": "Dead end",
+        "d": "Hazard marker"
+      },
+      "explanation": "The sign warns of a dead end: the road has no through exit. Plan a safe place to turn around."
+    },
+    "class7-core/q088": {
+      "question": "A shoulder check means:",
+      "options": {
+        "a": "Looking in the right outside mirror.",
+        "b": "Looking in the left outside mirror.",
+        "c": "Looking toward the blind spot in the direction you intend to move.",
+        "d": "Looking in both the inside and outside mirrors."
+      },
+      "explanation": "Checking the blind spot means briefly looking over your shoulder toward the side you intend to move to, in addition to using the mirrors."
+    },
+    "class7-core/q089": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "Divided highway ends",
+        "b": "Divided highway begins",
+        "c": "Obstruction: pass on the left",
+        "d": "Two-way traffic"
+      },
+      "explanation": "This sign warns that a divided highway begins ahead. Stay to the right of the median and follow the indicated lanes."
+    },
+    "class7-core/q090": {
+      "question": "Using the two-second rule to judge a safe following distance:",
+      "options": {
+        "a": "Is not accurate above 100 km/h.",
+        "b": "Is more accurate on country roads than in urban areas.",
+        "c": "Is not accurate below 30 km/h.",
+        "d": "Works at any speed."
+      },
+      "explanation": "A time-based gap adjusts to your speed. Keep at least two seconds in good conditions and more when traction or visibility decreases."
+    },
+    "class7-core/q091": {
+      "question": "When approaching an intersection showing a steady yellow traffic light, you should:",
+      "options": {
+        "a": "Continue because the light is about to turn green.",
+        "b": "Yield to vehicles on the right.",
+        "c": "Stop before the intersection unless you cannot stop safely.",
+        "d": "Speed up to get through the intersection."
+      },
+      "explanation": "At a steady yellow light, stop before the intersection if you can do so safely. Do not accelerate to try to beat the red light."
+    },
+    "class7-core/q092": {
+      "question": "A solid yellow line alongside a broken yellow line in the centre of a road means:",
+      "options": {
+        "a": "The road narrows ahead.",
+        "b": "Passing is permitted if the solid line is on your side.",
+        "c": "Passing is prohibited if the broken line is on your side.",
+        "d": "Passing is permitted if the broken line is on your side."
+      },
+      "explanation": "If the broken line is on your side, you may pass when the way is clear. A solid line on your side prohibits that pass."
+    },
+    "class7-core/q093": {
+      "question": "At 9 a.m. on a school day, what is the maximum speed in a rural school zone unless otherwise posted?",
+      "options": {
+        "a": "50 km/h",
+        "b": "20 km/h",
+        "c": "40 km/h",
+        "d": "30 km/h"
+      },
+      "explanation": "The default limit in an active school zone is 30 km/h. At 9 a.m. on a school day, the usual restriction is in effect; always check local signs."
+    },
+    "class7-core/q094": {
+      "question": "On a two-lane road, when passing vehicles travelling in the same direction, a driver:",
+      "options": {
+        "a": "Must pass on the left when it is safe.",
+        "b": "Must pass on the right when it is safe.",
+        "c": "Must always drive 30 km/h faster than the vehicle being passed.",
+        "d": "Should not begin passing until within 3 metres of the vehicle ahead."
+      },
+      "explanation": "In this situation, pass on the left after checking right of way, road markings and visibility. Do not exceed the speed limit."
+    },
+    "class7-core/q095": {
+      "question": "Parking in a space reserved for people with disabilities is permitted:",
+      "options": {
+        "a": "When the driver waits inside the vehicle.",
+        "b": "When the vehicle displays an appropriate placard or licence plate.",
+        "c": "When all other parking spaces are occupied.",
+        "d": "When the driver stops for less than five minutes."
+      },
+      "explanation": "An accessible space requires appropriate authorization used according to its conditions. Waiting inside the vehicle does not give you the right to occupy it."
+    },
+    "class7-core/q096": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "Off-road facilities",
+        "b": "Hospital services",
+        "c": "Hotel services",
+        "d": "Main highway marker"
+      },
+      "explanation": "The letter H identifies a hospital. Service signs help you locate facilities available nearby."
+    },
+    "class7-core/q097": {
+      "question": "What is the minimum distance you must leave when parking near a fire hydrant?",
+      "options": {
+        "a": "3 metres",
+        "b": "4 metres",
+        "c": "2 metres",
+        "d": "5 metres"
+      },
+      "explanation": "Do not park within 5 metres of a fire hydrant. If it is set back from the curb, measure from the point on the curb nearest the hydrant."
+    },
+    "class7-core/q098": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "Construction sign: flag person ahead",
+        "b": "Construction sign: detour ahead",
+        "c": "Warning: falling rocks ahead",
+        "d": "Construction sign: people working ahead"
+      },
+      "explanation": "The orange sign showing a worker indicates road work. Adjust your speed to the signs and watch for people and machinery."
+    },
+    "class7-core/q099": {
+      "question": "When driving in the right lane of a freeway, what should you do if another vehicle is trying to merge from the acceleration lane?",
+      "options": {
+        "a": "Move left if it is safe, or be prepared to adjust your speed.",
+        "b": "Stop to let the other vehicle in.",
+        "c": "Accelerate to close any gap in traffic.",
+        "d": "Insist that the other vehicle yield."
+      },
+      "explanation": "Help merging traffic by changing lanes if safe or adjusting your speed. Do not stop in the through lane to let a vehicle enter."
+    },
+    "class7-core/q100": {
+      "question": "When approaching a school bus from behind while its alternating amber lights are flashing, a driver must:",
+      "options": {
+        "a": "Prepare to stop: the alternating red lights will come on when the bus stops.",
+        "b": "Stop immediately because the bus is loading or unloading students.",
+        "c": "Prepare to stop because the lights may warn of a collision and stopped traffic ahead.",
+        "d": "Be cautious because the bus is approaching a railway crossing and is about to stop."
+      },
+      "explanation": "Alternating amber lights warn that the school bus is about to stop: prepare to stop. Alternating red lights and the extended stop sign require you to stop."
+    },
+    "class7-core/q101": {
+      "question": "Unless otherwise posted, school-zone speed restrictions apply on school days during these hours:",
+      "options": {
+        "a": "8 a.m. to 4:30 p.m.",
+        "b": "8:30 to 9:30 a.m., noon to 1 p.m., and 3:30 to 4 p.m.",
+        "c": "8 to 9:30 a.m., 11:30 a.m. to 1:30 p.m., and 3 to 4:30 p.m.",
+        "d": "8:30 a.m. to one hour after sunset"
+      },
+      "explanation": "The usual school-day hours are 8 to 9:30 a.m., 11:30 a.m. to 1:30 p.m., and 3 to 4:30 p.m. Municipalities may post different hours."
+    },
+    "class7-core/q102": {
+      "question": "Playground-zone restrictions are in effect:",
+      "options": {
+        "a": "From 8:30 a.m. to one hour after sunset.",
+        "b": "Only when school lets out at noon and after 4:30 p.m.",
+        "c": "During daylight hours and until 11 p.m.",
+        "d": "From 8 a.m. to 8 p.m."
+      },
+      "explanation": "Playground-zone restrictions normally apply every day from 8:30 a.m. to one hour after sunset. Posted local hours take precedence."
+    },
+    "class7-core/q103": {
+      "question": "Unless otherwise directed, which lane should a driver use to turn left from a one-way road?",
+      "options": {
+        "a": "The lane to the right of centre",
+        "b": "The left lane nearest the left curb",
+        "c": "The lane nearest the right curb",
+        "d": "The centre lane"
+      },
+      "explanation": "Prepare for a left turn from a one-way road in the far-left lane, unless otherwise directed."
+    },
+    "class7-core/q104": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "Right lane ends",
+        "b": "Added lane: free flow",
+        "c": "Right turn",
+        "d": "Dual turn lanes ahead"
+      },
+      "explanation": "The right lane ends: vehicles in it will need to join the remaining lane. Plan ahead and leave room for others."
+    },
+    "class7-core/q105": {
+      "question": "Under the graduated licensing program, a Class 7 learner may not drive between:",
+      "options": {
+        "a": "9 a.m. and 5 p.m.",
+        "b": "Midnight and 5 a.m.",
+        "c": "10 p.m. and 6 a.m.",
+        "d": "Midnight and 7 a.m."
+      },
+      "explanation": "A Class 7 learner cannot drive between midnight and 5 a.m. Having a supervising driver present does not remove this restriction."
+    },
+    "class7-core/q106": {
+      "question": "At an intersection showing a green right-turn arrow and a red light, a driver:",
+      "options": {
+        "a": "Must stop and wait for a green light before turning in the arrow's direction.",
+        "b": "May turn safely in the arrow's direction without stopping.",
+        "c": "May drive straight through without stopping.",
+        "d": "May turn left without stopping."
+      },
+      "explanation": "The green arrow permits only the movement it points to. Before turning right, make sure the path is clear."
+    },
+    "class7-core/q107": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "Playground area",
+        "b": "Pedestrian crossing",
+        "c": "Designated school bus stop",
+        "d": "School zone"
+      },
+      "explanation": "This sign marks a pedestrian crossing. Watch both sides of the road and yield to people crossing."
+    },
+    "class7-core/q108": {
+      "question": "When recovering from a skid, a driver should:",
+      "options": {
+        "a": "Accelerate and steer in the opposite direction to the skid.",
+        "b": "Brake and grip the steering wheel firmly.",
+        "c": "Steer in the direction the driver wants the front of the vehicle to go.",
+        "d": "Brake and countersteer."
+      },
+      "explanation": "Look and steer toward your intended path. Avoid sudden corrections that could cause another skid."
+    },
+    "class7-core/q109": {
+      "question": "When approaching a stopped school bus from behind while its alternating red lights are flashing, a driver must:",
+      "options": {
+        "a": "Sound the horn to warn pedestrians and pass at reduced speed.",
+        "b": "Stop behind the bus and wait until the flashing red lights stop.",
+        "c": "Move into the left lane, slow to 30 km/h and pass carefully.",
+        "d": "Stop behind the bus, check carefully for pedestrians and pass slowly if the way is clear."
+      },
+      "explanation": "Stop about 20 metres behind the bus. Wait until the alternating red lights are off and the stop sign is retracted before proceeding."
+    },
+    "class7-core/q110": {
+      "question": "What does this sign mean?",
+      "options": {
+        "a": "T-intersection",
+        "b": "Traffic lane ends",
+        "c": "Hidden intersection",
+        "d": "Trucks entering the highway ahead"
+      },
+      "explanation": "The sign warns of a T-intersection: the road ends at another road. Slow down and prepare to turn while respecting right of way."
+    },
+    "class7-core/q111": {
+      "question": "When approaching the crest of a hill on a two-lane highway, you should:",
+      "options": {
+        "a": "Exceed the speed limit if needed.",
+        "b": "Flash the headlights to warn oncoming vehicles.",
+        "c": "Stay toward the right side of your lane.",
+        "d": "Stay near the centre line to prevent others from passing."
+      },
+      "explanation": "Near a hillcrest, your view of oncoming traffic is limited. Stay toward the right side of your lane and do not begin passing."
+    }
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "locale": "en",
+  "packId": "class5-preparation",
+  "questions": {
+    "class5-preparation/q001": {
+      "question": "Before your booked Class 5 road test, where should you check the requirements specific to your appointment?",
+      "options": {
+        "a": "Your confirmation letter and the registry’s road-test information",
+        "b": "A friend’s checklist from a different province",
+        "c": "A standard checklist for the written knowledge test",
+        "d": "Only the vehicle’s maintenance booklet"
+      },
+      "explanation": "Alberta directs candidates to their confirmation letter. Confirm the documents and vehicle requirements with the registry before test day."
+    },
+    "class5-preparation/q002": {
+      "question": "Which service should you use to arrange a passenger-vehicle Class 5 road test?",
+      "options": {
+        "a": "The commercial Class 1–3 booking service only",
+        "b": "Any vehicle repair shop",
+        "c": "The office that issues municipal parking permits",
+        "d": "A registry agent offering passenger-vehicle road tests"
+      },
+      "explanation": "Class 5 passenger-vehicle tests are arranged through registry agents. Check that the chosen office offers road testing."
+    },
+    "class5-preparation/q003": {
+      "question": "You have outstanding fines owed to the Government of Alberta and want to book your road test. What is required first?",
+      "options": {
+        "a": "Pay only if the examiner asks on test day",
+        "b": "Replace payment with a driving-school certificate",
+        "c": "Pay the outstanding Alberta government fines",
+        "d": "Wait until after passing the road test to pay"
+      },
+      "explanation": "The road-test booking instructions require outstanding fines owed to the Government of Alberta to be paid before booking."
+    },
+    "class5-preparation/q004": {
+      "question": "After passing the Class 5 road test, can the road-test permit you purchased for the test serve as your updated driver’s licence?",
+      "options": {
+        "a": "Only until the new plastic licence card arrives",
+        "b": "No; take it to a registry agent to update your licence",
+        "c": "Yes; it automatically replaces the licence card",
+        "d": "Yes; it is a full non-GDL licence"
+      },
+      "explanation": "The road-test permit is not a driver’s licence. After passing, take it to a registry agent so your licence can be updated."
+    },
+    "class5-preparation/q005": {
+      "question": "What is the Class 5 road test designed to assess?",
+      "options": {
+        "a": "Safe vehicle handling, judgement and use of road rules in traffic",
+        "b": "Only memorizing the names of road signs",
+        "c": "Only answering written multiple-choice questions",
+        "d": "Driving a fixed route from memory"
+      },
+      "explanation": "The examiner assesses practical driving skills while you interact with other road users. A practice-quiz score cannot replace this assessment."
+    },
+    "class5-preparation/q006": {
+      "question": "You will use a borrowed car for your road test. What should you practise before the appointment?",
+      "options": {
+        "a": "Finding unfamiliar controls for the first time while moving",
+        "b": "Relying on the examiner to operate all controls",
+        "c": "Ignoring controls that differ from your usual car",
+        "d": "Identifying and operating its controls while safely parked"
+      },
+      "explanation": "The test includes identifying and operating vehicle controls. Become familiar with the car before driving it in traffic."
+    },
+    "class5-preparation/q007": {
+      "question": "After passing the road test, which assessment is also part of obtaining your Class 5-GDL licence?",
+      "options": {
+        "a": "A motorcycle skills test",
+        "b": "A second road test in every case",
+        "c": "A vision test at a registry agent",
+        "d": "An advanced road test immediately afterward"
+      },
+      "explanation": "Alberta lists a vision test after the road test and before purchasing the Class 5-GDL licence card. A medical report may also be requested."
+    },
+    "class5-preparation/q008": {
+      "question": "Is an advanced road test currently required solely to leave Alberta’s GDL program?",
+      "options": {
+        "a": "Only if the original road test was in an automatic car",
+        "b": "No; the advanced road-test requirement was removed",
+        "c": "Yes; everyone must repeat the Class 5 road test",
+        "d": "Yes, unless you completed a driving-school course"
+      },
+      "explanation": "Alberta removed the advanced road-test requirement to exit GDL on April 1, 2023. Other requirements for a full licence still apply."
+    },
+    "class5-preparation/q009": {
+      "question": "You have a Class 5-GDL licence. May you act as the required accompanying driver for a learner?",
+      "options": {
+        "a": "No; a GDL driver cannot be the learner’s accompanying driver",
+        "b": "Yes, as soon as you pass the road test",
+        "c": "Yes, if the learner is a relative",
+        "d": "Yes, if you stay on residential streets"
+      },
+      "explanation": "Passing the road test does not make a probationary driver eligible to supervise a learner. Alberta prohibits GDL drivers from being the accompanying driver."
+    },
+    "class5-preparation/q010": {
+      "question": "Your Class 5-GDL vehicle has five seat belts, including the driver’s. What is the maximum total number of people allowed in it?",
+      "options": {
+        "a": "Six, if one passenger holds a child",
+        "b": "Any number on a short trip",
+        "c": "Five passengers plus the driver",
+        "d": "Five, with an appropriate seat belt for each person"
+      },
+      "explanation": "With a Class 5-GDL licence, the total number of people cannot exceed the number of seat belts. The driver is included in that total."
+    },
+    "class5-preparation/q011": {
+      "question": "Before getting into a parked car, what does a walk-around help you check?",
+      "options": {
+        "a": "Only the dashboard fuel gauge",
+        "b": "Whether the radio works at high volume",
+        "c": "People or obstacles in the path, tire condition and possible fluid leaks",
+        "d": "Only whether the bodywork looks clean"
+      },
+      "explanation": "Check around and under the vehicle before entering. Children, obstacles, tire problems or leaks can make moving the vehicle unsafe."
+    },
+    "class5-preparation/q012": {
+      "question": "Which seating position best prepares you to control the vehicle?",
+      "options": {
+        "a": "One chosen only to give rear passengers more legroom",
+        "b": "One that lets you see clearly and operate the pedals and controls comfortably",
+        "c": "One that requires you to stretch to reach the brake",
+        "d": "One with the steering wheel blocking the instruments"
+      },
+      "explanation": "Adjust the seat before driving so you can see the road and instruments, reach the controls and use the pedals properly. In a manual car, you must be able to press the clutch fully."
+    },
+    "class5-preparation/q013": {
+      "question": "You move the driver’s seat to fit your height. What should you do before setting off?",
+      "options": {
+        "a": "Readjust the mirrors from the new driving position",
+        "b": "Keep the mirrors as the previous driver left them",
+        "c": "Adjust the mirrors while making the first turn",
+        "d": "Fold the outside mirrors to reduce distraction"
+      },
+      "explanation": "The guide places seat adjustment before mirror adjustment. Moving the seat changes your view, so set the mirrors from your actual driving position."
+    },
+    "class5-preparation/q014": {
+      "question": "How should an adult wear the lap portion of a seat belt?",
+      "options": {
+        "a": "Loose across the stomach",
+        "b": "Under both thighs",
+        "c": "Behind the back if the car has airbags",
+        "d": "Low and snug over the hips"
+      },
+      "explanation": "The lap belt belongs low and snug over the hips, with the shoulder strap across the chest and shoulder. Airbags do not replace seat belts."
+    },
+    "class5-preparation/q015": {
+      "question": "Frost covers the side windows and most of the windshield. You have cleared only a small viewing patch. What should you do?",
+      "options": {
+        "a": "Keep moving until the airflow clears every window",
+        "b": "Use only the rear-view camera for the whole trip",
+        "c": "Clear the obstructed windows and windshield before driving",
+        "d": "Leave immediately and rely on the small patch"
+      },
+      "explanation": "Windows and the windshield must not be obstructed by frost, snow, steam or other material that makes driving dangerous. Clear your view before moving."
+    },
+    "class5-preparation/q016": {
+      "question": "At night, your daytime running lights are on. Why should you still switch on the headlights?",
+      "options": {
+        "a": "Streetlights replace the vehicle’s lighting requirements",
+        "b": "Daytime lights are insufficient and may leave the tail-lights off",
+        "c": "Daytime lights always light every rear lamp fully",
+        "d": "Headlights are needed only outside cities"
+      },
+      "explanation": "Daytime running lights are not enough for night driving. The guide notes that tail-lights and instrument lights are not on with daytime running lights; use the proper headlight setting."
+    },
+    "class5-preparation/q017": {
+      "question": "After positioning the wheels correctly when parking an automatic car on a hill, how should you secure it?",
+      "options": {
+        "a": "Set the parking brake and select Park",
+        "b": "Use Park only and leave the parking brake released",
+        "c": "Leave it in Neutral with the engine running",
+        "d": "Hold it with the foot brake and then leave"
+      },
+      "explanation": "The guide calls for the parking brake plus Park in an automatic vehicle. Correct wheel direction is an additional safeguard, not a substitute."
+    },
+    "class5-preparation/q018": {
+      "question": "Your head restraint can tilt forward. What adjustment does the guide recommend for the gap behind your head?",
+      "options": {
+        "a": "Increase it so your head can move farther backward",
+        "b": "Tilt it as far away from your head as possible",
+        "c": "Remove the restraint if it feels close",
+        "d": "Reduce the gap; less than 10 cm is ideal"
+      },
+      "explanation": "Along with the correct height, a small gap helps the restraint support the head. The guide describes less than 10 cm as ideal when tilt adjustment is available."
+    },
+    "class5-preparation/q019": {
+      "question": "Before reversing out of a driveway, what check should you make before entering the vehicle?",
+      "options": {
+        "a": "Assume the driveway stayed clear since you parked",
+        "b": "Use the horn instead of checking behind",
+        "c": "Walk around and check for dangers behind it",
+        "d": "Check only the front license plate"
+      },
+      "explanation": "The guide specifically recommends walking around before reversing out of a driveway. Move only when the reversing path is clear of people, traffic and obstacles."
+    },
+    "class5-preparation/q020": {
+      "question": "Your vehicle has no rear side windows, or it has no rear window. What mirror equipment does the guide specify to help cover blind spots?",
+      "options": {
+        "a": "Folded outside mirrors and hazard lights",
+        "b": "Outside mirrors with an attached convex mirror",
+        "c": "An inside mirror by itself",
+        "d": "A decorative wide dashboard mirror only"
+      },
+      "explanation": "The guide specifies outside mirrors with an attached convex mirror when rear windows are unavailable. You still need to check traffic and make sure the lane change is safe and permitted."
+    },
+    "class5-preparation/q021": {
+      "question": "You are parked at the right curb and want to open the driver’s door into the traffic side. What should you do first?",
+      "options": {
+        "a": "Check mirrors and the left blind spot for traffic and cyclists",
+        "b": "Open the door wide so approaching cyclists see it",
+        "c": "Check only for cars ahead of the vehicle",
+        "d": "Rely on approaching riders to stop for your door"
+      },
+      "explanation": "Check for road users approaching from behind, including cyclists. Open the door only when safe and no wider than needed."
+    },
+    "class5-preparation/q022": {
+      "question": "You turn right onto a street with two lanes in your direction. A parked car blocks the curb lane immediately beyond the corner. According to the guide, which lane should you enter when safe?",
+      "options": {
+        "a": "Both lanes at once so other drivers cannot pass",
+        "b": "The blocked curb lane, even if you must stop in the intersection",
+        "c": "The oncoming lane on the opposite side of the yellow line",
+        "d": "The first available same-direction lane to the left of that obstruction"
+      },
+      "explanation": "For an obstruction close to the corner, the guide allows the first available same-direction lane to its left. Yield to vehicles already approaching in that lane and do not straddle two lanes."
+    },
+    "class5-preparation/q023": {
+      "question": "You are legally waiting in an intersection to turn left across oncoming traffic. Where should your front wheels point while stopped?",
+      "options": {
+        "a": "Right, against the curb",
+        "b": "Alternately left and right to signal your intention",
+        "c": "Straight ahead until it is safe to turn",
+        "d": "Left, toward the oncoming lane"
+      },
+      "explanation": "Keep the front wheels straight while waiting. If struck from behind, wheels already turned left could direct the vehicle into oncoming traffic."
+    },
+    "class5-preparation/q024": {
+      "question": "You pass your intended highway exit. What should you do?",
+      "options": {
+        "a": "Turn sharply across the remaining lanes",
+        "b": "Continue to the next exit and plan a safe return",
+        "c": "Stop on the shoulder and reverse to the exit",
+        "d": "Reverse along the deceleration lane"
+      },
+      "explanation": "Continue onward if you miss an exit. Do not stop and reverse on the highway, its shoulder or an emergency stopping lane."
+    },
+    "class5-preparation/q025": {
+      "question": "A highway deceleration lane is short. Which statement best reflects the guide’s advice?",
+      "options": {
+        "a": "You may need to begin reducing speed on the highway, while planning and signalling safely",
+        "b": "You must always keep highway speed until fully off the ramp",
+        "c": "You should brake sharply only at the end of the lane",
+        "d": "You should stop in the travel lane to wait for more space"
+      },
+      "explanation": "Do most slowing in the deceleration lane if possible. A short lane may require earlier slowing; plan the exit and avoid abrupt actions."
+    },
+    "class5-preparation/q026": {
+      "question": "Your light is green, but the lane beyond the intersection is full. What should you do?",
+      "options": {
+        "a": "Enter because the green light guarantees space",
+        "b": "Stop on the far crosswalk until traffic moves",
+        "c": "Follow the vehicle ahead even if you will block cross traffic",
+        "d": "Wait before entering until you can clear the intersection and far crosswalk"
+      },
+      "explanation": "A green light does not justify blocking an intersection. Enter only when there is room to clear it completely, including the crosswalk on the far side."
+    },
+    "class5-preparation/q027": {
+      "question": "Parked vehicles block your view at an intersection with no signs or signals. How should you approach?",
+      "options": {
+        "a": "Look only to the right without checking the left",
+        "b": "Accelerate to cross before hidden traffic arrives",
+        "c": "Reduce speed enough to stop easily and check both directions",
+        "d": "Keep speed because there is no stop sign"
+      },
+      "explanation": "At an uncontrolled intersection, adjust speed to visibility and conditions. Restricted views require an approach that lets you stop easily; check both directions."
+    },
+    "class5-preparation/q028": {
+      "question": "At a four-way stop, you and the driver on your right stop at the same time, and your paths would conflict. What courteous sequence does the guide describe?",
+      "options": {
+        "a": "The larger vehicle always goes first",
+        "b": "Let the driver on your right proceed first, and move only when safe",
+        "c": "Go first because you are turning right",
+        "d": "Both accelerate at once to avoid delay"
+      },
+      "explanation": "At an all-way stop, courtesy gives the first arrival the first turn. For simultaneous arrivals, let the vehicle on the right proceed first, while still checking that it is safe."
+    },
+    "class5-preparation/q029": {
+      "question": "A driver behind you wants to pass on a highway. Should you drive in the emergency stopping lane to make room?",
+      "options": {
+        "a": "No; do not use that lane to assist passing",
+        "b": "Yes, whenever the lane appears empty",
+        "c": "Yes, if you turn on the hazard lights",
+        "d": "Only if your right tires stay outside the solid line"
+      },
+      "explanation": "The emergency stopping lane is not a travel or passing lane. The guide says not to use it to pass or help another vehicle pass."
+    },
+    "class5-preparation/q030": {
+      "question": "You are in the left lane of a two-lane traffic circle and cannot safely take your intended exit. What should you do?",
+      "options": {
+        "a": "Force your way across the vehicle in the right lane",
+        "b": "Stop across both lanes to wait for a gap",
+        "c": "Change lanes abruptly inside the circle",
+        "d": "Stay in your lane and go around again"
+      },
+      "explanation": "If you cannot take the exit safely, stay in your lane and go around again. Do not force an exit or change lanes within the circle; follow its signs and markings."
+    },
+    "class5-preparation/q031": {
+      "question": "When driving in a rural area, how far ahead does the guide recommend looking for developing hazards?",
+      "options": {
+        "a": "Only as far as the next centre-line dash",
+        "b": "One second ahead regardless of speed",
+        "c": "At least 20 to 25 seconds ahead",
+        "d": "Only to the vehicle directly in front"
+      },
+      "explanation": "The guide recommends a visual lead of at least 20 to 25 seconds in rural areas. Keep scanning around you as well; this is a looking-ahead interval, not a following gap."
+    },
+    "class5-preparation/q032": {
+      "question": "You anticipate slowing or stopping. What additional observation does the guide recommend?",
+      "options": {
+        "a": "Ignore traffic behind until the vehicle has stopped",
+        "b": "Glance in the rear-view mirrors to know what is behind",
+        "c": "Look only at the brake pedal",
+        "d": "Keep watching the rear-view mirror continuously"
+      },
+      "explanation": "Check behind when anticipating a slowdown or stop. Use a brief glance while maintaining attention to the road ahead."
+    },
+    "class5-preparation/q033": {
+      "question": "A driveway is hidden beyond a curve. What proactive approach best fits the guide?",
+      "options": {
+        "a": "Anticipate unseen traffic and be ready to reduce the risk before reaching it",
+        "b": "Assume nobody can enter because you cannot see them",
+        "c": "Wait for a vehicle to appear before considering any response",
+        "d": "Focus only on vehicles already in your lane"
+      },
+      "explanation": "Restricted views and hidden driveways are fixed hazards. Proactive driving means anticipating a developing problem rather than assuming others will always respond correctly."
+    },
+    "class5-preparation/q034": {
+      "question": "A tire suddenly goes flat while you are driving. What is the guide’s recommended initial response?",
+      "options": {
+        "a": "Brake hard immediately and turn sharply to the shoulder",
+        "b": "Accelerate to keep the damaged tire rotating",
+        "c": "Release the steering wheel so the car can settle",
+        "d": "Hold the wheel firmly, ease off the accelerator and resist immediate braking"
+      },
+      "explanation": "Keep the vehicle controlled and let it slow by easing off the accelerator. Once speed is reduced and control is regained, brake gently and move to a safe place."
+    },
+    "class5-preparation/q035": {
+      "question": "Your car has ABS and you need to brake in an emergency. What should you do?",
+      "options": {
+        "a": "Release the pedal whenever it vibrates",
+        "b": "Use only the parking brake",
+        "c": "Apply firm, steady brake pressure and steer toward the intended path",
+        "d": "Pump the brake pedal rapidly"
+      },
+      "explanation": "With ABS, keep firm, steady pressure rather than pumping or releasing the pedal. Pedal vibration can be the system operating; look and steer where you want to go."
+    },
+    "class5-preparation/q036": {
+      "question": "The brake warning light comes on while driving, and you have confirmed the parking brake is released. What should you do?",
+      "options": {
+        "a": "Test the brakes by accelerating to highway speed",
+        "b": "Move to a safe place as soon as it is safe and have the brakes checked",
+        "c": "Continue the trip because the car still moves",
+        "d": "Cover the warning light to avoid distraction"
+      },
+      "explanation": "The light may warn of a brake-system problem. Pull over safely; do not keep driving until the brakes have been properly checked and repaired."
+    },
+    "class5-preparation/q037": {
+      "question": "On a wet road, your tires lose contact with the surface and the car begins to hydroplane. What should you do?",
+      "options": {
+        "a": "Ease off the accelerator without braking and steer toward your intended path",
+        "b": "Brake sharply to force the tires down",
+        "c": "Accelerate to push through the water faster",
+        "d": "Make a sudden steering movement"
+      },
+      "explanation": "The guide advises against braking during hydroplaning. Reduce accelerator pressure so the vehicle slows, and look and steer where you want the front of the vehicle to go."
+    },
+    "class5-preparation/q038": {
+      "question": "Road conditions become icy while cruise control is active. What should you do?",
+      "options": {
+        "a": "Keep cruise control on because it prevents wheel slip",
+        "b": "Increase the set speed to cross the ice quickly",
+        "c": "Use cruise control only while turning",
+        "d": "Stop using cruise control and manage speed for the conditions"
+      },
+      "explanation": "Do not use cruise control in poor weather and road conditions. It may continue applying acceleration when the tires meet ice, increasing the risk of losing control."
+    },
+    "class5-preparation/q039": {
+      "question": "Power steering assistance fails while you are moving. What should you expect?",
+      "options": {
+        "a": "The car will automatically steer to the shoulder",
+        "b": "Only accelerating will restore steering control",
+        "c": "The vehicle can still be steered, but turning the wheel takes more effort",
+        "d": "The steering wheel must always lock solid"
+      },
+      "explanation": "The guide states that you can still steer after power-assistance failure, but more effort is needed. Maintain control and respond safely rather than assuming the steering is locked."
+    },
+    "class5-preparation/q040": {
+      "question": "You begin to feel tired during a drive. What response does the guide recommend?",
+      "options": {
+        "a": "Rely on louder music instead of stopping",
+        "b": "Stop in a safe place for a rest",
+        "c": "Keep driving until your judgement feels worse",
+        "d": "Increase speed to finish before falling asleep"
+      },
+      "explanation": "Fatigue slows reactions and affects judgement. The guide recommends stopping for a rest when you feel tired; being well rested before the trip also matters."
+    }
+  }
+}

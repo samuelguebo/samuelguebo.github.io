@@ -1,35 +1,32 @@
 <!doctype html>
-<html lang="fr-CA">
+<html lang="fr-CA" data-theme="solar">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#123d39">
-  <meta name="description" content="Préparez votre permis de classe 7 en Alberta, en français. 111 questions expliquées, panneaux, révision des erreurs et examens blancs gratuits.">
-  <title>En route — Le permis Alberta, en français</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFFCF7">
+  <meta name="description" content="En route avec AICSA : pratique de conduite en Alberta, classes 7 et 5, en français et en anglais. Questions expliquées et sources officielles.">
+  <title>En route avec AICSA · Alberta</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css">
   <script type="module" src="app.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Aller au contenu</a>
-  <header class="header">
-    <a class="brand" href="#home" aria-label="En route, accueil"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M6 27 13 5h6l7 22M16 8v5m0 5v7"/></svg></span><span>en route<span class="brand-dot">.</span></span></a>
-    <nav aria-label="Navigation principale">
-      <a href="#home" data-nav="home">Apprendre</a>
-      <a href="#exam" data-nav="exam">Examen blanc</a>
-      <a href="#progress" data-nav="progress">Mes progrès</a>
-    </nav>
-    <span class="locale"><span aria-hidden="true">✦</span> Alberta <span class="locale-divider">/</span> FR</span>
-  </header>
-  <div id="storage-notice" class="notice" role="status" hidden>La sauvegarde est indisponible dans ce navigateur. Vous pouvez pratiquer, mais votre progression sera perdue en quittant la page.</div>
-  <main id="main" tabindex="-1"><p class="loading">Préparons votre prochaine étape…</p></main>
-  <footer class="footer">
-    <span>Un peu de pratique. Beaucoup plus de confiance.</span>
-    <div><a href="#resources">Sources et crédits</a><span>Outil indépendant · Classe 7</span></div>
-  </footer>
-  <dialog id="confirm-dialog" aria-labelledby="dialog-title">
-    <div class="dialog-content"><span class="eyebrow">EXAMEN BLANC</span><h2 id="dialog-title">Terminer votre examen ?</h2><p id="dialog-description"></p><div class="dialog-actions"><button class="button secondary" id="cancel-finish">Continuer l’examen</button><button class="button primary" id="confirm-finish">Voir mes résultats</button></div></div>
+  <div class="app-shell">
+    <header class="header">
+      <a class="brand" href="#home" aria-label="En route, accueil"><strong>En route<span>.</span></strong><small id="brand-subtitle">AVEC AICSA</small></a>
+      <span class="aicsa-logo"><img src="assets/aicsa-mark.png" alt="AICSA" width="74" height="63"></span>
+      <span class="mountain mountain-back" aria-hidden="true"></span><span class="mountain" aria-hidden="true"></span>
+    </header>
+    <div class="background-motifs" aria-hidden="true"><span class="motif-flower">✿</span><span class="motif-wheat">♧</span><span class="motif-peaks">⌁</span><span class="motif-route">⌁</span></div>
+    <div id="storage-notice" class="notice" role="status" hidden></div>
+    <div id="action-notice" class="notice" role="status" hidden></div>
+    <main id="main" tabindex="-1"><p class="loading">Préparons votre prochaine étape…</p></main>
+    <nav class="bottom-tabs" aria-label="Navigation principale"></nav>
+  </div>
+  <dialog id="confirm-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description">
+    <div class="dialog-content"><span class="eyebrow" id="dialog-eyebrow"></span><h2 id="dialog-title"></h2><p id="dialog-description"></p><div class="dialog-actions"><button class="button secondary" id="cancel-finish"></button><button class="button primary" id="confirm-finish"></button></div></div>
   </dialog>
-  <noscript><p class="notice">Activez JavaScript pour utiliser les questions interactives. Le <a href="https://www.alberta.ca/driver-guides-overview-and-pdf-versions">guide officiel de l’Alberta</a> reste accessible.</p></noscript>
+  <noscript><p class="notice">JavaScript est nécessaire pour pratiquer. / JavaScript is needed to practise. <a href="https://www.alberta.ca/driver-guides-overview-and-pdf-versions">Alberta driver guides</a></p></noscript>
 </body>
 </html>

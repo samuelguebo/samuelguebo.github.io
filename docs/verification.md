@@ -1,4 +1,53 @@
-# Verification · November 28, 2026
+# Verification
+
+## Bilingual mobile redesign · November 29, 2026
+
+### Functional checks
+
+- All 19 Node tests pass. This includes the existing scoring/session checks,
+  draft filtering, official-source URL constraints, bilingual answer identity,
+  exact legacy French/answer-key parity, old bookmark/session migration,
+  stable-choice recovery after reordering and Class 5 scoring boundaries.
+- JavaScript syntax and content validation pass for all 151 bilingual records.
+  The generated catalogue index is current. The existing homepage and both
+  other tools are still compared byte-for-byte against their deployment output.
+- Completed a ten-question English Class 5 session in the browser: arbitrary
+  test answers produced 3/10. Feedback, bookmark state and the locked answer
+  survived refresh. Results and all corrections survived refresh as well.
+- Completed a thirty-question French Class 7 mock exam: arbitrary test answers
+  produced 9/30. Deferred a question, refreshed midway, cancelled completion,
+  verified the updated 29-answer count, returned through the question index,
+  answered the deferred question and finished. No corrections appeared early.
+- Confirmed Profile navigation from the class chip, optional accented first
+  name, Class 7/5, French/English, three themes and sound preference state.
+- Confirmed all 24 sign cards and sign-reveal content load at 320px; no broken
+  images or browser console errors/warnings were observed in the checked flows.
+- Independently reviewed all 40 Class 5 items against official sources. Three
+  precision findings were corrected and rechecked; see `class5-review.md`.
+
+### Rendered fidelity
+
+- Reviewed solar Home and Profile, dark Home/Profile/Learn/Progress, green Home,
+  question feedback, both result types and the sign library.
+- Checked 320px, 390px, 736px and 1280px viewport widths; no horizontal overflow
+  was observed on the checked screens. Reset the temporary viewport override.
+- Confirmed the original AICSA mark, mountain header, Alberta motifs, compact
+  class chip and solid circular theme controls follow the locked direction.
+- Corrected the green primary-button fill and checked the amber button again.
+- Corrected judged-answer specificity and checked red wrong-answer and green
+  correct-answer surfaces in a bookmarked English Class 5 review.
+- Added matching English labels to the existing three teaching SVGs without
+  changing their geometry. Alt text and question wording localize independently.
+
+### Limits
+
+Browser-based checks cover the HTML5 mock, not native mobile packaging, a
+physical-device audio/accessibility certification or instructor certification.
+Local progress remains browser-specific. All browser answers and the test
+first name were synthetic; no learner production data was used. Official
+Alberta resources remain the authority for driving rules.
+
+## Original release · November 28, 2026
 
 ## Functional checks
 

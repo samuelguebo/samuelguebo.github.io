@@ -1,0 +1,406 @@
+{
+  "locale": "fr",
+  "packId": "class5-preparation",
+  "questions": {
+    "class5-preparation/q001": {
+      "question": "Avant votre examen pratique de classe 5, où devez-vous vérifier les exigences propres à votre rendez-vous ?",
+      "options": {
+        "a": "Dans votre confirmation et les renseignements du bureau d’immatriculation",
+        "b": "Dans la liste d’un ami ayant passé son examen dans une autre province",
+        "c": "Dans une liste générale pour l’examen théorique écrit",
+        "d": "Uniquement dans le carnet d’entretien du véhicule"
+      },
+      "explanation": "L’Alberta renvoie les candidats à leur confirmation. Vérifiez les documents et les exigences du véhicule auprès du bureau avant le jour de l’examen."
+    },
+    "class5-preparation/q002": {
+      "question": "À quel service devez-vous vous adresser pour réserver un examen pratique de classe 5 pour une voiture ?",
+      "options": {
+        "a": "Uniquement au service des examens commerciaux de classes 1 à 3",
+        "b": "À n’importe quel atelier de réparation automobile",
+        "c": "Au bureau municipal des permis de stationnement",
+        "d": "À un bureau d’immatriculation offrant les examens pratiques"
+      },
+      "explanation": "Les examens de classe 5 pour voitures sont réservés auprès des bureaux d’immatriculation. Vérifiez que le bureau choisi offre ce service."
+    },
+    "class5-preparation/q003": {
+      "question": "Vous devez encore payer des amendes au gouvernement de l’Alberta et voulez réserver votre examen pratique. Que faut-il faire d’abord ?",
+      "options": {
+        "a": "Les payer seulement si l’examinateur le demande le jour même",
+        "b": "Remplacer le paiement par une attestation d’école de conduite",
+        "c": "Payer les amendes impayées dues au gouvernement de l’Alberta",
+        "d": "Attendre d’avoir réussi l’examen pour les payer"
+      },
+      "explanation": "Les instructions de réservation exigent de payer les amendes impayées dues au gouvernement de l’Alberta avant de réserver."
+    },
+    "class5-preparation/q004": {
+      "question": "Après la réussite de l’examen de classe 5, le permis d’examen pratique acheté pour passer l’épreuve peut-il servir de permis de conduire mis à jour ?",
+      "options": {
+        "a": "Seulement jusqu’à l’arrivée de la nouvelle carte de permis",
+        "b": "Non; apportez-le au bureau d’immatriculation pour faire mettre à jour votre permis",
+        "c": "Oui; il remplace automatiquement la carte de permis",
+        "d": "Oui; il constitue un permis complet sans probation"
+      },
+      "explanation": "Le permis d’examen pratique n’est pas un permis de conduire. Après la réussite, apportez-le au bureau pour faire mettre à jour votre permis."
+    },
+    "class5-preparation/q005": {
+      "question": "Que vise à évaluer l’examen pratique de classe 5 ?",
+      "options": {
+        "a": "La maîtrise du véhicule, le jugement et l’application des règles dans la circulation",
+        "b": "Seulement la mémorisation du nom des panneaux",
+        "c": "Seulement des réponses écrites à choix multiples",
+        "d": "La conduite sur un trajet appris par cœur"
+      },
+      "explanation": "L’examinateur évalue les compétences de conduite en présence d’autres usagers. Un résultat de quiz ne remplace pas cette évaluation."
+    },
+    "class5-preparation/q006": {
+      "question": "Vous utiliserez une voiture empruntée pour l’examen. Que devez-vous préparer avant le rendez-vous ?",
+      "options": {
+        "a": "Découvrir les commandes en roulant pour la première fois",
+        "b": "Compter sur l’examinateur pour actionner toutes les commandes",
+        "c": "Ignorer les commandes différentes de celles de votre voiture habituelle",
+        "d": "Repérer et utiliser ses commandes lorsque le véhicule est stationné en sécurité"
+      },
+      "explanation": "L’examen comprend le repérage et l’utilisation des commandes. Familiarisez-vous avec la voiture avant de circuler."
+    },
+    "class5-preparation/q007": {
+      "question": "Après la réussite de l’examen pratique, quelle évaluation fait aussi partie de l’obtention du permis de classe 5 probatoire ?",
+      "options": {
+        "a": "Une épreuve de conduite de motocyclette",
+        "b": "Un deuxième examen pratique dans tous les cas",
+        "c": "Un examen de la vue au bureau d’immatriculation",
+        "d": "Un examen pratique avancé immédiatement après"
+      },
+      "explanation": "L’Alberta prévoit un examen de la vue avant l’achat de la carte de classe 5 probatoire. Un rapport médical peut aussi être demandé."
+    },
+    "class5-preparation/q008": {
+      "question": "Un examen pratique avancé est-il actuellement exigé uniquement pour sortir du programme de permis progressif de l’Alberta ?",
+      "options": {
+        "a": "Seulement si le premier examen a été passé avec une boîte automatique",
+        "b": "Non; cette exigence a été supprimée",
+        "c": "Oui; tout le monde doit refaire l’examen de classe 5",
+        "d": "Oui, sauf si vous avez suivi un cours de conduite"
+      },
+      "explanation": "L’examen pratique avancé n’est plus exigé pour sortir du programme depuis le 1er avril 2023. Les autres conditions du permis complet restent applicables."
+    },
+    "class5-preparation/q009": {
+      "question": "Vous détenez un permis de classe 5 probatoire. Pouvez-vous être l’accompagnateur exigé pour un apprenti conducteur ?",
+      "options": {
+        "a": "Non; un conducteur probatoire ne peut pas remplir ce rôle",
+        "b": "Oui, dès la réussite de l’examen pratique",
+        "c": "Oui, si l’apprenti est de votre famille",
+        "d": "Oui, si vous restez dans les rues résidentielles"
+      },
+      "explanation": "La réussite de l’examen ne rend pas un conducteur probatoire admissible à accompagner un apprenti. L’Alberta interdit ce rôle aux titulaires d’un permis probatoire."
+    },
+    "class5-preparation/q010": {
+      "question": "Votre véhicule compte cinq ceintures, conducteur compris, et vous avez un permis de classe 5 probatoire. Combien de personnes au total pouvez-vous transporter ?",
+      "options": {
+        "a": "Six, si un passager tient un enfant",
+        "b": "Autant que possible pour un court trajet",
+        "c": "Cinq passagers en plus du conducteur",
+        "d": "Cinq, chacune avec une ceinture appropriée"
+      },
+      "explanation": "Avec un permis probatoire, le nombre total de personnes ne peut pas dépasser le nombre de ceintures. Le conducteur compte dans ce total."
+    },
+    "class5-preparation/q011": {
+      "question": "Avant de monter dans une voiture stationnée, que permet de vérifier le tour du véhicule ?",
+      "options": {
+        "a": "Seulement la jauge de carburant du tableau de bord",
+        "b": "Le fonctionnement de la radio à fort volume",
+        "c": "Les personnes ou obstacles sur le trajet, les pneus et les fuites possibles",
+        "d": "Seulement la propreté de la carrosserie"
+      },
+      "explanation": "Inspectez les abords et le dessous du véhicule avant de monter. Un enfant, un obstacle, un problème de pneu ou une fuite peut rendre le départ dangereux."
+    },
+    "class5-preparation/q012": {
+      "question": "Quelle position au volant vous prépare le mieux à maîtriser le véhicule ?",
+      "options": {
+        "a": "Une position choisie uniquement pour l’espace aux jambes des passagers arrière",
+        "b": "Une position permettant de bien voir et d’actionner confortablement pédales et commandes",
+        "c": "Une position obligeant à vous étirer pour atteindre le frein",
+        "d": "Une position où le volant cache les instruments"
+      },
+      "explanation": "Avant de partir, réglez le siège pour voir la route et les instruments et atteindre correctement les commandes. Avec une boîte manuelle, vous devez pouvoir enfoncer complètement l’embrayage."
+    },
+    "class5-preparation/q013": {
+      "question": "Vous déplacez le siège conducteur pour l’adapter à votre taille. Que devez-vous faire avant le départ ?",
+      "options": {
+        "a": "Régler de nouveau les rétroviseurs depuis cette position",
+        "b": "Conserver les réglages du conducteur précédent",
+        "c": "Régler les rétroviseurs pendant le premier virage",
+        "d": "Rabattre les rétroviseurs extérieurs pour moins vous distraire"
+      },
+      "explanation": "Le guide prévoit le réglage du siège avant celui des rétroviseurs. Le déplacement du siège modifie votre vue; réglez-les depuis votre position réelle de conduite."
+    },
+    "class5-preparation/q014": {
+      "question": "Comment un adulte doit-il porter la partie abdominale de la ceinture ?",
+      "options": {
+        "a": "Lâche sur le ventre",
+        "b": "Sous les deux cuisses",
+        "c": "Derrière le dos si le véhicule possède des coussins gonflables",
+        "d": "Basse et bien ajustée sur les hanches"
+      },
+      "explanation": "La sangle abdominale doit être basse et ajustée sur les hanches; la sangle diagonale passe sur la poitrine et l’épaule. Les coussins gonflables ne remplacent pas la ceinture."
+    },
+    "class5-preparation/q015": {
+      "question": "Le givre couvre les vitres latérales et presque tout le pare-brise. Vous n’avez dégagé qu’un petit espace. Que devez-vous faire ?",
+      "options": {
+        "a": "Rouler jusqu’à ce que l’air dégage toutes les vitres",
+        "b": "Utiliser uniquement la caméra de recul pendant le trajet",
+        "c": "Dégager les vitres et le pare-brise obstrués avant de partir",
+        "d": "Partir immédiatement en regardant par le petit espace"
+      },
+      "explanation": "Le givre, la neige, la buée ou d’autres matières ne doivent pas obstruer les vitres au point de rendre la conduite dangereuse. Dégagez la vue avant de bouger."
+    },
+    "class5-preparation/q016": {
+      "question": "La nuit, vos feux de jour sont allumés. Pourquoi devez-vous quand même allumer les phares ?",
+      "options": {
+        "a": "L’éclairage public remplace l’éclairage exigé du véhicule",
+        "b": "Les feux de jour ne suffisent pas et peuvent laisser les feux arrière éteints",
+        "c": "Les feux de jour allument toujours tous les feux arrière",
+        "d": "Les phares sont nécessaires seulement hors des villes"
+      },
+      "explanation": "Les feux de jour ne suffisent pas la nuit. Le guide précise qu’ils n’allument pas les feux arrière ni l’éclairage des instruments; utilisez le réglage approprié des phares."
+    },
+    "class5-preparation/q017": {
+      "question": "Après avoir orienté correctement les roues d’une voiture automatique stationnée en pente, comment devez-vous l’immobiliser ?",
+      "options": {
+        "a": "Serrer le frein de stationnement et sélectionner la position P",
+        "b": "Utiliser seulement la position P sans frein de stationnement",
+        "c": "Laisser la boîte au point mort avec le moteur en marche",
+        "d": "Maintenir le frein au pied puis quitter la voiture"
+      },
+      "explanation": "Le guide demande le frein de stationnement et la position P pour une boîte automatique. L’orientation des roues est une protection supplémentaire."
+    },
+    "class5-preparation/q018": {
+      "question": "Votre appuie-tête peut s’incliner vers l’avant. Quel réglage le guide recommande-t-il pour l’espace derrière la tête ?",
+      "options": {
+        "a": "Agrandir l’espace pour laisser la tête reculer davantage",
+        "b": "Incliner l’appuie-tête le plus loin possible de la tête",
+        "c": "Retirer l’appuie-tête s’il semble proche",
+        "d": "Réduire l’espace; moins de 10 cm est idéal"
+      },
+      "explanation": "En plus de la bonne hauteur, un faible espace aide l’appuie-tête à soutenir la tête. Le guide indique que moins de 10 cm est idéal si l’inclinaison se règle."
+    },
+    "class5-preparation/q019": {
+      "question": "Avant de sortir d’une entrée en marche arrière, quelle vérification devez-vous effectuer avant de monter ?",
+      "options": {
+        "a": "Supposer que l’entrée est restée libre depuis le stationnement",
+        "b": "Klaxonner au lieu de regarder derrière",
+        "c": "Faire le tour du véhicule et rechercher les dangers derrière",
+        "d": "Vérifier uniquement la plaque avant"
+      },
+      "explanation": "Le guide recommande de faire le tour du véhicule avant de reculer hors d’une entrée. Ne reculez que si le trajet est libre de personnes, de circulation et d’obstacles."
+    },
+    "class5-preparation/q020": {
+      "question": "Votre véhicule n’a pas de vitres latérales arrière ou n’a pas de lunette arrière. Quel équipement le guide prévoit-il pour aider à couvrir les angles morts ?",
+      "options": {
+        "a": "Les rétroviseurs extérieurs rabattus et les feux de détresse",
+        "b": "Des rétroviseurs extérieurs munis d’un miroir convexe",
+        "c": "Le rétroviseur intérieur seul",
+        "d": "Un miroir décoratif large sur le tableau de bord uniquement"
+      },
+      "explanation": "Le guide prévoit des rétroviseurs extérieurs avec un miroir convexe lorsque les vitres arrière manquent. Il faut toujours vérifier la circulation et la sécurité du changement de voie."
+    },
+    "class5-preparation/q021": {
+      "question": "Vous êtes stationné à droite et voulez ouvrir la portière conducteur du côté de la circulation. Que devez-vous faire d’abord ?",
+      "options": {
+        "a": "Vérifier les rétroviseurs et l’angle mort gauche pour repérer véhicules et cyclistes",
+        "b": "Ouvrir grand pour que les cyclistes voient la portière",
+        "c": "Vérifier seulement les voitures devant vous",
+        "d": "Compter sur les cyclistes pour s’arrêter devant la portière"
+      },
+      "explanation": "Recherchez les usagers qui arrivent de l’arrière, y compris les cyclistes. Ouvrez seulement lorsque c’est sûr, sans ouvrir plus que nécessaire."
+    },
+    "class5-preparation/q022": {
+      "question": "Vous tournez à droite vers une rue à deux voies dans votre sens. Une voiture stationnée bloque la voie en bordure juste après le coin. Quelle voie devez-vous emprunter lorsque c’est sûr ?",
+      "options": {
+        "a": "Deux voies à la fois pour empêcher les dépassements",
+        "b": "La voie bloquée, même s’il faut s’arrêter dans le carrefour",
+        "c": "La voie opposée, de l’autre côté de la ligne jaune",
+        "d": "La première voie disponible dans votre sens à gauche de cet obstacle"
+      },
+      "explanation": "Si l’obstacle est proche du coin, le guide prévoit la première voie disponible dans votre sens à sa gauche. Cédez le passage aux véhicules déjà dans cette voie et n’occupez pas deux voies."
+    },
+    "class5-preparation/q023": {
+      "question": "Vous attendez légalement dans un carrefour pour tourner à gauche en traversant la circulation opposée. Comment garder les roues avant pendant l’arrêt ?",
+      "options": {
+        "a": "Braquées à droite contre la bordure",
+        "b": "Alternativement à gauche et à droite pour annoncer le virage",
+        "c": "Droites jusqu’à ce que le virage soit sûr",
+        "d": "Braquées à gauche vers la circulation opposée"
+      },
+      "explanation": "Gardez les roues avant droites pendant l’attente. Si vous êtes heurté par l’arrière, des roues déjà braquées à gauche risquent de vous diriger vers les véhicules en face."
+    },
+    "class5-preparation/q024": {
+      "question": "Vous dépassez la sortie d’autoroute que vous vouliez prendre. Que devez-vous faire ?",
+      "options": {
+        "a": "Couper brusquement les voies restantes",
+        "b": "Continuer jusqu’à la prochaine sortie et prévoir un retour sûr",
+        "c": "Vous arrêter sur l’accotement et reculer jusqu’à la sortie",
+        "d": "Reculer dans la voie de décélération"
+      },
+      "explanation": "Continuez si vous manquez une sortie. Ne vous arrêtez pas pour reculer sur l’autoroute, l’accotement ou la voie d’arrêt d’urgence."
+    },
+    "class5-preparation/q025": {
+      "question": "La voie de décélération d’une sortie est courte. Quelle réponse correspond le mieux au guide ?",
+      "options": {
+        "a": "Il peut être nécessaire de ralentir déjà sur l’autoroute, en préparant et signalant la sortie",
+        "b": "Il faut toujours garder la vitesse de l’autoroute jusqu’à la fin de la bretelle",
+        "c": "Il faut freiner brusquement seulement au bout de la voie",
+        "d": "Il faut s’arrêter dans la voie de circulation pour attendre plus d’espace"
+      },
+      "explanation": "Ralentissez surtout dans la voie de décélération si possible. Une voie courte peut exiger de ralentir plus tôt; préparez la sortie sans manœuvre brusque."
+    },
+    "class5-preparation/q026": {
+      "question": "Le feu est vert, mais la voie après le carrefour est pleine. Que devez-vous faire ?",
+      "options": {
+        "a": "Entrer parce que le feu vert garantit l’espace",
+        "b": "Attendre sur le passage pour piétons opposé",
+        "c": "Suivre le véhicule devant même si vous bloquez la circulation transversale",
+        "d": "Attendre avant d’entrer de pouvoir dégager le carrefour et le passage pour piétons opposé"
+      },
+      "explanation": "Un feu vert n’autorise pas à bloquer le carrefour. Entrez seulement si vous pouvez le dégager entièrement, y compris le passage pour piétons de l’autre côté."
+    },
+    "class5-preparation/q027": {
+      "question": "Des véhicules stationnés cachent la vue d’un carrefour sans panneau ni feu. Comment devez-vous l’aborder ?",
+      "options": {
+        "a": "Regarder seulement à droite sans vérifier à gauche",
+        "b": "Accélérer pour passer avant la circulation cachée",
+        "c": "Ralentir suffisamment pour pouvoir vous arrêter facilement et vérifier des deux côtés",
+        "d": "Garder votre vitesse puisqu’il n’y a pas d’arrêt obligatoire"
+      },
+      "explanation": "À un carrefour non contrôlé, adaptez votre vitesse à la visibilité et aux conditions. Une vue masquée exige de pouvoir vous arrêter facilement; vérifiez des deux côtés."
+    },
+    "class5-preparation/q028": {
+      "question": "À un arrêt à quatre sens, vous et le conducteur à votre droite vous arrêtez en même temps, et vos trajectoires se croiseraient. Quel ordre de courtoisie décrit le guide ?",
+      "options": {
+        "a": "Toujours laisser passer le plus gros véhicule",
+        "b": "Laisser passer d’abord le conducteur à droite, puis avancer lorsque c’est sûr",
+        "c": "Passer d’abord parce que vous tournez à droite",
+        "d": "Accélérer tous les deux pour éviter un retard"
+      },
+      "explanation": "À un arrêt toutes directions, la courtoisie donne le premier passage au premier arrivé. En cas d’arrivée simultanée, laissez d’abord passer le véhicule à droite, sans négliger la sécurité."
+    },
+    "class5-preparation/q029": {
+      "question": "Un conducteur derrière vous veut dépasser sur une route principale. Devez-vous rouler dans la voie d’arrêt d’urgence pour lui faire de la place ?",
+      "options": {
+        "a": "Non; n’utilisez pas cette voie pour faciliter un dépassement",
+        "b": "Oui, dès qu’elle semble vide",
+        "c": "Oui, en allumant les feux de détresse",
+        "d": "Seulement si vos pneus droits restent au-delà de la ligne continue"
+      },
+      "explanation": "La voie d’arrêt d’urgence n’est pas une voie de circulation ou de dépassement. Le guide interdit de l’utiliser pour dépasser ou faciliter un dépassement."
+    },
+    "class5-preparation/q030": {
+      "question": "Vous êtes dans la voie gauche d’un carrefour giratoire à deux voies et ne pouvez pas prendre votre sortie en sécurité. Que devez-vous faire ?",
+      "options": {
+        "a": "Couper la route au véhicule dans la voie droite",
+        "b": "Vous arrêter en travers des deux voies en attendant un espace",
+        "c": "Changer brusquement de voie dans le carrefour",
+        "d": "Rester dans votre voie et faire un autre tour"
+      },
+      "explanation": "Le guide recommande de rester dans sa voie et de refaire un tour si la sortie ne peut pas se faire en sécurité. Ne forcez pas le passage; respectez panneaux et marquage."
+    },
+    "class5-preparation/q031": {
+      "question": "En milieu rural, à quelle distance dans le temps le guide recommande-t-il de regarder pour repérer les dangers à venir ?",
+      "options": {
+        "a": "Seulement jusqu’au prochain trait de la ligne centrale",
+        "b": "Une seconde devant vous, quelle que soit la vitesse",
+        "c": "Au moins 20 à 25 secondes devant vous",
+        "d": "Seulement jusqu’au véhicule qui vous précède"
+      },
+      "explanation": "Le guide recommande de regarder au moins 20 à 25 secondes à l’avance en milieu rural. Continuez aussi à observer les alentours; ce délai n’est pas une distance de suivi."
+    },
+    "class5-preparation/q032": {
+      "question": "Vous prévoyez de ralentir ou de vous arrêter. Quelle observation supplémentaire le guide recommande-t-il ?",
+      "options": {
+        "a": "Ignorer la circulation arrière jusqu’à l’arrêt complet",
+        "b": "Jeter un coup d’œil aux rétroviseurs pour savoir ce qui vous suit",
+        "c": "Regarder uniquement la pédale de frein",
+        "d": "Fixer le rétroviseur sans interruption"
+      },
+      "explanation": "Vérifiez derrière vous lorsque vous prévoyez de ralentir ou de vous arrêter. Faites un bref contrôle en gardant votre attention sur la route devant."
+    },
+    "class5-preparation/q033": {
+      "question": "Une entrée est cachée derrière un virage. Quelle attitude correspond le mieux à la conduite préventive du guide ?",
+      "options": {
+        "a": "Anticiper un véhicule masqué et être prêt à réduire le risque avant de l’atteindre",
+        "b": "Supposer que personne ne peut entrer puisque vous ne le voyez pas",
+        "c": "Attendre qu’un véhicule apparaisse avant d’envisager une réaction",
+        "d": "Observer uniquement les véhicules déjà dans votre voie"
+      },
+      "explanation": "Les vues limitées et les entrées cachées sont des dangers fixes. Conduire de façon préventive consiste à anticiper les problèmes plutôt qu’à compter sur la réaction parfaite des autres."
+    },
+    "class5-preparation/q034": {
+      "question": "Un pneu se dégonfle soudainement pendant que vous roulez. Quelle réaction initiale recommande le guide ?",
+      "options": {
+        "a": "Freiner fort immédiatement en tournant brusquement vers l’accotement",
+        "b": "Accélérer pour maintenir la rotation du pneu endommagé",
+        "c": "Lâcher le volant pour laisser la voiture se stabiliser",
+        "d": "Tenir fermement le volant, relâcher l’accélérateur et éviter de freiner immédiatement"
+      },
+      "explanation": "Gardez la maîtrise du véhicule et laissez-le ralentir en relâchant l’accélérateur. Une fois la vitesse réduite et le contrôle retrouvé, freinez doucement et gagnez un endroit sûr."
+    },
+    "class5-preparation/q035": {
+      "question": "Votre voiture est équipée de freins ABS et vous devez freiner en urgence. Que devez-vous faire ?",
+      "options": {
+        "a": "Relâcher la pédale dès qu’elle vibre",
+        "b": "Utiliser uniquement le frein de stationnement",
+        "c": "Appuyer fermement et constamment sur le frein en dirigeant le véhicule vers la trajectoire voulue",
+        "d": "Pomper rapidement sur la pédale"
+      },
+      "explanation": "Avec l’ABS, maintenez une pression ferme et constante sans pomper ni relâcher la pédale. Les vibrations peuvent venir du fonctionnement du système; regardez et dirigez-vous vers la trajectoire voulue."
+    },
+    "class5-preparation/q036": {
+      "question": "Le témoin de frein s’allume en roulant et vous avez vérifié que le frein de stationnement est desserré. Que devez-vous faire ?",
+      "options": {
+        "a": "Accélérer jusqu’à la vitesse d’autoroute pour tester les freins",
+        "b": "Gagner un endroit sûr dès que possible en sécurité et faire vérifier les freins",
+        "c": "Continuer le trajet puisque le véhicule avance encore",
+        "d": "Cacher le témoin pour éviter une distraction"
+      },
+      "explanation": "Le témoin peut annoncer un problème de freinage. Arrêtez-vous en sécurité; ne reprenez pas la route avant une vérification et une réparation appropriées."
+    },
+    "class5-preparation/q037": {
+      "question": "Sur une route mouillée, les pneus perdent le contact avec le sol et la voiture fait de l’aquaplanage. Que devez-vous faire ?",
+      "options": {
+        "a": "Relâcher l’accélérateur sans freiner et diriger le véhicule vers la trajectoire voulue",
+        "b": "Freiner brusquement pour plaquer les pneus au sol",
+        "c": "Accélérer pour traverser l’eau plus vite",
+        "d": "Donner un coup de volant soudain"
+      },
+      "explanation": "Le guide déconseille de freiner pendant l’aquaplanage. Relâchez l’accélérateur pour ralentir, puis regardez et dirigez l’avant du véhicule vers la trajectoire souhaitée."
+    },
+    "class5-preparation/q038": {
+      "question": "La route devient glacée alors que le régulateur de vitesse est activé. Que devez-vous faire ?",
+      "options": {
+        "a": "Le garder activé parce qu’il empêche les pneus de glisser",
+        "b": "Augmenter la vitesse réglée pour franchir la glace plus vite",
+        "c": "L’utiliser uniquement dans les virages",
+        "d": "Cesser d’utiliser le régulateur et adapter vous-même la vitesse"
+      },
+      "explanation": "N’utilisez pas le régulateur par mauvais temps ou sur une mauvaise chaussée. Il peut continuer à accélérer lorsque les pneus rencontrent la glace et favoriser une perte de contrôle."
+    },
+    "class5-preparation/q039": {
+      "question": "L’assistance de direction tombe en panne pendant que vous roulez. À quoi devez-vous vous attendre ?",
+      "options": {
+        "a": "La voiture se dirige automatiquement vers l’accotement",
+        "b": "Seule une accélération permet de retrouver la direction",
+        "c": "Le véhicule reste dirigeable, mais tourner le volant demande plus d’effort",
+        "d": "Le volant se bloque obligatoirement"
+      },
+      "explanation": "Le guide précise que la direction reste possible après la perte d’assistance, mais qu’elle demande plus d’effort. Gardez le contrôle sans supposer que le volant est bloqué."
+    },
+    "class5-preparation/q040": {
+      "question": "Vous commencez à ressentir de la fatigue pendant le trajet. Quelle réaction recommande le guide ?",
+      "options": {
+        "a": "Remplacer l’arrêt par de la musique plus forte",
+        "b": "Vous arrêter dans un endroit sûr pour vous reposer",
+        "c": "Continuer jusqu’à ce que votre jugement se dégrade davantage",
+        "d": "Accélérer pour arriver avant de vous endormir"
+      },
+      "explanation": "La fatigue ralentit les réactions et altère le jugement. Le guide recommande de vous arrêter pour vous reposer lorsque vous êtes fatigué, et de partir bien reposé."
+    }
+  }
+}
