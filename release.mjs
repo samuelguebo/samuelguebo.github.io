@@ -7,7 +7,7 @@ import {gunzipSync} from 'node:zlib';
 const root = fileURLToPath(new URL('.', import.meta.url));
 const digest = bytes => createHash('sha256').update(bytes).digest('hex');
 export function validateRelease(metadata, compressed) {
-  if (metadata.format !== 'en-route-static-v1' || metadata.artifact !== 'en-route.bundle.gz' || metadata.targetPath !== 'drivers-test' || metadata.sourceRepository !== 'samuelguebo/unity' || metadata.sourcePath !== 'games/en-route' || !/^[a-f0-9]{40}$/.test(metadata.sourceCommit || '')) throw new Error('Invalid En route release metadata');
+  if (metadata.format !== 'en-route-static-v1' || metadata.artifact !== 'en-route.bundle.gz' || metadata.targetPath !== 'drivers-test' || metadata.sourceRepository !== 'samuelguebo/unity' || metadata.sourcePath !== 'games/aicsa-enroute' || !/^[a-f0-9]{40}$/.test(metadata.sourceCommit || '')) throw new Error('Invalid En route release metadata');
   if (digest(compressed) !== metadata.sha256) throw new Error('En route release checksum mismatch');
   const bundle = JSON.parse(gunzipSync(compressed, {maxOutputLength: 32 * 1024 * 1024}).toString('utf8'));
   if (bundle.format !== metadata.format || !Array.isArray(bundle.files) || bundle.files.length !== metadata.files) throw new Error('Invalid release inventory');
