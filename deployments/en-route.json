@@ -2,9 +2,9 @@
   "format": "en-route-static-v1",
   "sourceRepository": "samuelguebo/unity",
   "sourcePath": "games/aicsa-enroute",
-  "sourceCommit": "f2c7249e90a1fbd042b8f32ad0fddbba5b91b5aa",
+  "sourceCommit": "d73b5ee2c8c2313c6b16c3b2aadbdfee96e25a15",
   "artifact": "en-route.bundle.gz",
-  "sha256": "946cdfc45eaebdf20ee12c9ce1e38bb0bb5f8138c1a26d3c949905de0a177a99",
-  "files": 70,
+  "sha256": "7f617efe1d026b00f4ab5500d1b953faedd8e21ee1d547a6243c6423fa495cd1",
+  "files": 76,
   "targetPath": "drivers-test"
 }
